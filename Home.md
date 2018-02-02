@@ -14,3 +14,7 @@ Then copy it to a sdcard:
 gunzip omr-*.img.gz
 dd bs=4M if=omr-*.img of=/dev/sdX conv=fsync
 ```
+
+## Install the VPS
+
+You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.

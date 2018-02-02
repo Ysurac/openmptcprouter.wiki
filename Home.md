@@ -1,6 +1,8 @@
+***** It's in alpha state, it's not finished yet. A script to deploy the VPS part will be made soon. *****
+
 OpenMPTCProuter use MultiPath TCP to aggregate multiple Internet connections and OpenWrt.
 
-For now, the image can be installed on x86_64 with UEFI and Raspberry PI 3. A VPS is also needed.
+The image can be installed on x86_64 with UEFI and Raspberry PI 3. A VPS is also needed.
 
 ## Install from pre-compiled images
 

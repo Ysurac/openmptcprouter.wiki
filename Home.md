@@ -1,5 +1,5 @@
 
-**It's in alpha state, it's not finished yet. A script to deploy the VPS part will be available soon.**
+**It's in alpha state, documentation is not finished yet.**
 
 
 OpenMPTCProuter use MultiPath TCP to aggregate multiple Internet connections and OpenWrt.

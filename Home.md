@@ -30,7 +30,7 @@ sudo apt-get install shadowsocks-libev linux-mptcp
 
 ### Configure Shadowsocks
 
-In /etc/shadowsocks-libev
+In _/etc/shadowsocks-libev_:
 ```json
 {
     "server":["[::0]", "0.0.0.0"],
@@ -40,6 +40,8 @@ In /etc/shadowsocks-libev
     "timeout":120,
     "method":"aes-256-cfb",
     "verbose":2,
-    "prefer_ipv6": true
+    "prefer_ipv6": true,
+    "fast_open": true
 }
 ```
+Put this file in _/etc/sysctl.d/_: [Shadowsocks sysctl](https://github.com/Ysurac/openmptcprouter-feeds/raw/master/shadowsocks-libev/files/shadowsocks.conf)

@@ -23,7 +23,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 
 ```sh
 sudo apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
-echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
-apt-get update
-apt-get install shadowsocks-libev linux-mptcp
+sudo echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install shadowsocks-libev linux-mptcp
 ```

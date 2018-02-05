@@ -27,3 +27,19 @@ sudo echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/source
 sudo apt-get update
 sudo apt-get install shadowsocks-libev linux-mptcp
 ```
+
+### Configure Shadowsocks
+
+In /etc/shadowsocks-libev
+```json
+{
+    "server":["[::0]", "0.0.0.0"],
+    "server_port":65101,
+    "local_port":1081,
+    "password":"MySecretPassword",
+    "timeout":120,
+    "method":"aes-256-cfb",
+    "verbose":2,
+    "prefer_ipv6": true
+}
+```

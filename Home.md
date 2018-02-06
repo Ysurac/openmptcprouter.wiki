@@ -24,15 +24,16 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 
 ### On Debian
 
+As root:
 ```sh
-sudo apt-get install apt-get install dirmngr
-sudo apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
-sudo echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
-sudo apt-get update
-sudo apt-get install linux-mptcp
-sudo sh -c 'printf "deb http://deb.debian.org/debian stretch-backports main" > /etc/apt/sources.list.d/stretch-backports.list'
-sudo apt update
-sudo apt -t stretch-backports install shadowsocks-libev
+apt-get install apt-get install dirmngr
+apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
+echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
+apt-get update
+apt-get install linux-mptcp
+sh -c 'printf "deb http://deb.debian.org/debian stretch-backports main" > /etc/apt/sources.list.d/stretch-backports.list'
+apt update
+apt -t stretch-backports install shadowsocks-libev
 ```
 
 ### Configure Shadowsocks
@@ -51,15 +52,16 @@ In _/etc/shadowsocks-libev_:
     "fast_open": true
 }
 ```
-To optimize shadowsocks:
+To optimize shadowsocks, as root:
 ```sh
 cd /etc/sysctl.d/
-sudo wget https://www.openmptcprouter.com/server/shadowsocks.conf
-sudo sysctl --system
+wget https://www.openmptcprouter.com/server/shadowsocks.conf
+sysctl --system
 ```
 
 ### Run shadowsocks
 
+As root:
 ```sh
 systemctl start shadowsocks-libev-server@config.service
 ```

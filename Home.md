@@ -29,7 +29,10 @@ sudo apt-get install apt-get install dirmngr
 sudo apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
 sudo echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
 sudo apt-get update
-sudo apt-get install shadowsocks-libev linux-mptcp
+sudo apt-get install linux-mptcp
+sudo sh -c 'printf "deb http://deb.debian.org/debian stretch-backports main" > /etc/apt/sources.list.d/stretch-backports.list'
+sudo apt update
+sudo apt -t stretch-backports install shadowsocks-libev
 ```
 
 ### Configure Shadowsocks

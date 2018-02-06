@@ -52,3 +52,9 @@ In _/etc/shadowsocks-libev_:
 }
 ```
 Put this file in _/etc/sysctl.d/_: [Shadowsocks sysctl](https://github.com/Ysurac/openmptcprouter-feeds/raw/master/shadowsocks-libev/files/shadowsocks.conf) and then ```sudo sysctl --system```
+
+### Run shadowsocks
+
+```sh
+systemctl start shadowsocks-libev-server@config.service
+```

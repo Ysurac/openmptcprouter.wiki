@@ -51,7 +51,7 @@ In _/etc/shadowsocks-libev_:
     "fast_open": true
 }
 ```
-Put this file in _/etc/sysctl.d/_: [Shadowsocks sysctl](https://github.com/Ysurac/openmptcprouter-feeds/raw/master/shadowsocks-libev/files/shadowsocks.conf) and then ```sudo sysctl --system```
+Put this file in _/etc/sysctl.d/_: [Shadowsocks sysctl](https://www.openmptcprouter.com/server/shadowsocks.conf) and then ```sudo sysctl --system```
 
 ### Run shadowsocks
 

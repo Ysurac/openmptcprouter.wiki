@@ -10,7 +10,8 @@ The image can be installed on x86_64 with UEFI and Raspberry PI 3. A VPS is also
 
 You can download precompiled images from [https://www.openmptcprouter.com/](https://www.openmptcprouter.com/)
 
-Then copy it to a sdcard:
+### For Raspberry PI 3
+Download the image, then copy it to a sdcard:
 
 ```sh
 gunzip omr-*.img.gz

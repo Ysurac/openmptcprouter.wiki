@@ -26,7 +26,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 
 As root:
 ```sh
-apt-get install update
+apt-get update
 apt-get install dirmngr
 apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
 echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list

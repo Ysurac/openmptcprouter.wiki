@@ -57,8 +57,7 @@ In _/etc/shadowsocks-libev_:
 ```
 To optimize shadowsocks, as root:
 ```sh
-cd /etc/sysctl.d/
-wget https://www.openmptcprouter.com/server/shadowsocks.conf
+wget -O /etc/sysctl.d/90-shadowsocks.conf https://www.openmptcprouter.com/server/shadowsocks.conf
 sysctl --system
 ```
 

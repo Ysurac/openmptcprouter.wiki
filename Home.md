@@ -51,7 +51,8 @@ In _/etc/shadowsocks-libev_:
     "verbose":2,
     "prefer_ipv6": true,
     "fast_open": true,
-    "reuse_port": true
+    "reuse_port": true,
+    "mptcp": true
 }
 ```
 To optimize shadowsocks, as root:

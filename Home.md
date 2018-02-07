@@ -50,7 +50,8 @@ In _/etc/shadowsocks-libev_:
     "method":"aes-256-cfb",
     "verbose":2,
     "prefer_ipv6": true,
-    "fast_open": true
+    "fast_open": true,
+    "reuse_port": true
 }
 ```
 To optimize shadowsocks, as root:

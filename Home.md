@@ -6,7 +6,7 @@ OpenMPTCProuter use MultiPath TCP to aggregate multiple Internet connections and
 
 The image can be installed on x86_64 with UEFI and Raspberry PI 3. A VPS is also needed.
 
-## Install from pre-compiled images
+# Install from pre-compiled images
 
 You can download precompiled images from [https://www.openmptcprouter.com/](https://www.openmptcprouter.com/)
 
@@ -18,11 +18,19 @@ gunzip omr-*.img.gz
 dd bs=4M if=omr-*.img of=/dev/sdX conv=fsync
 ```
 
-## Install the VPS
+# Install the VPS
 
 You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.
 
-### On Debian
+## Automatically
+### On Debian 9 Stretch
+
+```sh
+wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | sh
+```
+
+# Manually
+### On Debian 9 Stretch
 
 As root:
 ```sh

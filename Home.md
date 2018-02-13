@@ -26,7 +26,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 ### On Debian 9 Stretch
 
 ```sh
-wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | sh
+wget -O - http://www.openmptcprouter.com/server/debian9-x86_64.sh | sh
 ```
 
 # Manually

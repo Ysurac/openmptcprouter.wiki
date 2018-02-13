@@ -22,6 +22,10 @@ dd bs=4M if=omr-*.img of=/dev/sdX conv=fsync
 
 You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.
 
+This will not work on Scaleway VPS (they don't allow kernel changes).
+
+Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
+
 ## Automatically
 ### On Debian 9 Stretch
 

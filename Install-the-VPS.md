@@ -1,4 +1,3 @@
-# Install the VPS
 
 You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.
 

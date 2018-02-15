@@ -1,7 +1,7 @@
 [Home](Home)
 ***
 Install
-* [Precompiled Images](Precompiled-images)
+* [Router Install](Router-install)
 * [VPS Install](Install-the-VPS)
 ***
 [Technologies](Technologies)

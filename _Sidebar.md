@@ -1,7 +1,7 @@
 [Home](Home)
 ***
 Install
-* [VPS Install](Install-the-VPS)
 * [Precompiled Images](Precompiled-images)
+* [VPS Install](Install-the-VPS)
 ***
 [Technologies](Technologies)

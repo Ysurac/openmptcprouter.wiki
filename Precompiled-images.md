@@ -9,4 +9,4 @@ gunzip omr-*.img.gz
 dd bs=4M if=omr-*.img of=/dev/sdX conv=fsync
 ```
 
-The Rapsberry is then available at ip 192.168.100.1
+The Raspberry PI is then available at ip 192.168.100.1

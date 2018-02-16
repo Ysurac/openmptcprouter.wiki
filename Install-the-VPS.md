@@ -21,6 +21,8 @@ Shadowsocks port is 65101.
 
 Glorytun port is 65001.
 
+If you want to redirect ports 1-64999 to OpenMPTCProuter, you need to uncomment last line of ```/etc/shorewall/rules```, you can then manage redirections from the router.
+
 # Manually
 ### On Debian 9 Stretch
 

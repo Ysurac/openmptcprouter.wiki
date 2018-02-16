@@ -7,7 +7,7 @@ Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
 
 ## Automatically
 ### On Debian 9 Stretch
-
+As root:
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64.sh | sh
 ```

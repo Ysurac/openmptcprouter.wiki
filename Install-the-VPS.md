@@ -4,6 +4,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 This will not work on Scaleway VPS (they don't allow kernel changes).
 
 Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
+Should work on most KVM VPS.
 
 ## Automatically
 ### On Debian 9 Stretch

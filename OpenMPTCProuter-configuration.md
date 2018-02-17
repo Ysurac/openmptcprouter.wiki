@@ -1,0 +1,16 @@
+Examples for an ADSL connection and a 4G connection.
+
+# Boxes
+Disable DHCP on the ADSL box and set it to IP 192.168.10.1
+
+Disable DHCP on the 4G router and set it to IP 192.168.11.1
+
+# OpenMPTCProuter
+Set wan1 to fixed IP 192.168.10.2:
+![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_155958.png)
+
+Set wan2 to fixed IP 192.168.11.2:
+![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_155656.png)
+
+Configure shadowsocks:
+![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_160220.png)

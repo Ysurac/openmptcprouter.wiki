@@ -9,7 +9,7 @@ Should work on most KVM VPS.
 Work with all dedicated server.
 
 ## Automatically
-### On Debian 9 Stretch
+### On Debian 9 Stretch x86_64
 As root:
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64.sh | sh

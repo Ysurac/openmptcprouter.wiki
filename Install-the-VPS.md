@@ -6,6 +6,8 @@ This will not work on Scaleway VPS (they don't allow kernel changes).
 Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
 Should work on most KVM VPS.
 
+Work with all dedicated server.
+
 ## Automatically
 ### On Debian 9 Stretch
 As root:

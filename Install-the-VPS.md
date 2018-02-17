@@ -60,12 +60,18 @@ In _/etc/shadowsocks-libev_:
 To optimize shadowsocks, as root:
 ```sh
 wget -O /etc/sysctl.d/90-shadowsocks.conf https://www.openmptcprouter.com/server/shadowsocks.conf
-sysctl --system
 ```
+This file use OLIA TCP congestion instead of Cubic, if you want to use olia:
+```sh
+echo mptcp_olia >> /etc/modules
+``
 
-### Run shadowsocks
+### Add shadowsocks to boot
 
 As root:
 ```sh
-systemctl start shadowsocks-libev-server@config.service
+systemctl disable shadowsocks-libev
+systemctl enable shadowsocks-libev-server@config.service
 ```
+
+Now you can reboot.

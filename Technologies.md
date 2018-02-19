@@ -3,6 +3,7 @@ OpenMPTCP use:
 * [MPTCP](https://www.multipath-tcp.org/)
 * [shadowsocks](http://shadowsocks.org/)
 * [Glorytun](https://github.com/angt/glorytun)
+* [unbound](http://unbound.net/)
 
 OpenMPTCP add:
 * LuCi interface to Glorytun

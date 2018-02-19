@@ -7,7 +7,8 @@ OpenMPTCP use:
 * [unbound](http://unbound.net/)
 
 OpenMPTCP add:
-* LuCi interface to Glorytun
+* LuCI interface to Glorytun
 * macvlan support to luci-mod-admin-full
-* MPTCP support to shadowsocks-libev OpenWrt/LEDE package and LuCi interface
+* MPTCP support to shadowsocks-libev OpenWrt/LEDE package and LuCI interface
 * MPTCP support to luci-mod-admin-full
+* simple-obfs support to shadowsocks-libev LuCI interface

@@ -2,6 +2,7 @@ OpenMPTCP use:
 * [LEDE](https://lede-project.org/)
 * [MPTCP](https://www.multipath-tcp.org/)
 * [shadowsocks](http://shadowsocks.org/)
+* [simple-obfs](https://github.com/shadowsocks/simple-obfs)
 * [Glorytun](https://github.com/angt/glorytun)
 * [unbound](http://unbound.net/)
 

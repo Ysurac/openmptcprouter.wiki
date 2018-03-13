@@ -7,7 +7,7 @@ Download the image, then copy it to a sdcard:
 
 ```sh
 gunzip omr-*.img.gz
-dd bs=4M if=omr-*.img of=/dev/sdX conv=fsync
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
 The Raspberry PI is then available at ip 192.168.100.1

@@ -14,3 +14,5 @@ OpenMPTCP add:
 * MPTCP support to luci-mod-admin-full
 * simple-obfs support to shadowsocks-libev LuCI interface
 * IPv6 support to shadowsocks-libev package and LuCI interface
+* Quota support with an interface
+* Connection tracker support with an interface

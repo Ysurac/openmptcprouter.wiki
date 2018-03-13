@@ -37,6 +37,7 @@ All these files are downloaded by the script:
 * [config.json](http://www.openmptcprouter.com/server/config.json): shadowsocks config
 * [shadowsocks.conf](http://www.openmptcprouter.com/server/shadowsocks.conf): shadowsocks sysctl.d optimization and mptcp config
 * [openmptcprouter-shorewall.tar.gz](http://www.openmptcprouter.com/server/openmptcprouter-shorewall.tar.gz): shorewall default configuration
+* [openmptcprouter-shorewall6.tar.gz](http://www.openmptcprouter.com/server/openmptcprouter-shorewall6.tar.gz): shorewall6 default configuration
 * [glorytun-tcp-run](http://www.openmptcprouter.com/server/glorytun-tcp-run): script to run glorytun with configuration parameters
 * [glorytun-tcp@.service.in](http://www.openmptcprouter.com/server/glorytun-tcp@.service.in): glorytun systemd service
 * [glorytun.network](http://www.openmptcprouter.com/server/glorytun.network): glorytun systemd network

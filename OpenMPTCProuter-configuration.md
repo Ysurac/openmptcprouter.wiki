@@ -5,10 +5,16 @@ Disable DHCP on the ADSL box and set it to IP `192.168.10.1`
 
 Disable DHCP on the 4G router and set it to IP `192.168.11.1`
 
+
 # OpenMPTCProuter
 OpenMPTCProuter web interface is accessible at http://192.168.100.1/
 
 Default user _root_ with empty password.
+
+## Wizard
+Go to menu **System -> OpenMPTCProuter -> Wizard**.
+
+## Manual configuration
 
 
 Set wan1 to fixed IP `192.168.10.2`:

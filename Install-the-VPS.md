@@ -43,6 +43,7 @@ All these files are downloaded by the script:
 * [glorytun.network](http://www.openmptcprouter.com/server/glorytun.network): glorytun systemd network
 * [tun0.glorytun](http://www.openmptcprouter.com/server/tun0.glorytun): glorytun default configuration
 
+All files are also available here: https://github.com/Ysurac/openmptcprouter-vps
 
 
 # Manually

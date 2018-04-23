@@ -8,4 +8,6 @@ Configuration
 * [Minimum configuration](OpenMPTCProuter-configuration)
 * [Port forwarding](Port-forwarding)
 ***
+[FAQ](FAQ)
+***
 [Technologies](Technologies)

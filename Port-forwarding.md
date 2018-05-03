@@ -9,3 +9,8 @@ On the VPS, you need to uncomment last lines of ```/etc/shorewall/rules``` to fo
 DNAT        net     vpn:10.0.0.2      tcp     1-64999
 DNAT        net     vpn:10.0.0.2      udp     1-64999
 ```
+
+And restart shorewall:
+```
+systemctl restart shorewall
+```

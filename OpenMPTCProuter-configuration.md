@@ -5,6 +5,7 @@ Disable DHCP on the ADSL box and set it to IP `192.168.10.1`
 
 Disable DHCP on the 4G router and set it to IP `192.168.11.1`
 
+You should also disable IPv6 on both box, else IPv6 traffic can use a box as output.
 
 # OpenMPTCProuter
 OpenMPTCProuter web interface is accessible at http://192.168.100.1/

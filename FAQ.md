@@ -26,3 +26,7 @@ cd myplatform/source
 make menuconfig
 make -j6
 ```
+
+* **UDP is too slow, what can I do?**
+
+You can disable UDP redirection though ShadowSocks in *Services*->*ShadowSocks*->*Redir Rules* and set *ss-redir for UDP* to *unset*. This will use Glorytun VPN if enabled, else you Master WAN connection.

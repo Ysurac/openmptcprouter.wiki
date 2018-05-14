@@ -17,7 +17,9 @@ You can also increase **IPv4 TCP Keepalive time** in the menu **System->OpenMPTC
 To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
 ```
 git clone https://github.com/Ysurac/openmptcprouter-vps.git
+cd openmptcprouter-vps
 OMR_TARGET="myplatform" ./build.sh
-cd rpi/source
+cd myplatform/source
 make menuconfig
+make -j6
 ```

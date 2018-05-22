@@ -10,6 +10,6 @@ Configuration
 ***
 [FAQ](FAQ)
 ***
-[Create image for unsupported platform](Create-image-for-unsupported-platform)
+[unsupported platform](Create-image-for-unsupported-platform)
 ***
 [Technologies](Technologies)

@@ -1,6 +1,9 @@
 **Any platform where images are not generated are unsupported platform. No support for any of them. This may or may not work**
 
-You need to be under Linux with all tools needed to compile OpenWrt.
+You need to be under Linux with all tools needed to compile OpenWrt. This should be enough for Debian:
+
+```apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk zlib1g-dev```
+
 
 To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
 

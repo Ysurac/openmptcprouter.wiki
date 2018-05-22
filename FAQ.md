@@ -17,18 +17,8 @@ You can also increase **IPv4 TCP Keepalive time** in the menu **System->OpenMPTC
 
 * **How to use OpenMPTCProuter on another platform?**
 
-To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
-```
-git clone https://github.com/Ysurac/openmptcprouter-vps.git
-cd openmptcprouter-vps
-OMR_TARGET="myplatform" ./build.sh
-```
-Then select your arch in the menu and build it:
-```
-cd myplatform/source
-make menuconfig 
-make -j6
-```
+Follow [Create image for unsupported platform](Create-image-for-unsupported-platform)
+
 
 * **UDP is too slow, what can I do?**
 

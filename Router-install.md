@@ -2,7 +2,7 @@
 
 You can download precompiled images from [https://www.openmptcprouter.com/](https://www.openmptcprouter.com/)
 
-### For Raspberry PI 3
+### For Raspberry PI 2/3
 Download the image, then copy it to a sdcard:
 
 ```sh
@@ -11,3 +11,6 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
 The Raspberry PI is then available at ip 192.168.100.1
+
+### For Virtualbox
+Set one interface as a Intel PRO/1000 MT set to bridge with promiscous mode enabled.

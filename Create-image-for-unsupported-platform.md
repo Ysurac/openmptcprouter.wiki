@@ -12,7 +12,7 @@ git clone https://github.com/Ysurac/openmptcprouter-vps.git
 cd openmptcprouter-vps
 OMR_TARGET="myplatform" ./build.sh
 ```
-Then select your arch in the menu and build it:
+Then select your arch in the menu and build it like this:
 ```
 cd myplatform/source
 make menuconfig 

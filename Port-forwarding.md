@@ -1,4 +1,5 @@
-You need to have Glorytun configured on OpenMPTCProuter.
+You need to have Glorytun configured on OpenMPTCProuter. If you want to do this manually follow this [guide](https://github.com/Ysurac/openmptcprouter/wiki/Glorytun-configuration).
+
 
 On the VPS, you need to uncomment last lines of ```/etc/shorewall/rules``` to forward ports from the VPS to OpenMPTCProuter via GloryTUN like this:
 ```

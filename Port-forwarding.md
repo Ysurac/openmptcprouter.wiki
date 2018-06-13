@@ -2,10 +2,10 @@ You need to have Glorytun configured on OpenMPTCProuter. If you want to do this 
 
 
 # VPS configuration
-On the VPS, you need to uncomment last lines of ```/etc/shorewall/rules``` to forward ports from the VPS to OpenMPTCProuter via GloryTUN like this:
+On the VPS, you need to uncomment last lines of ```/etc/shorewall/rules``` to forward ports from the VPS to OpenMPTCProuter via GloryTUN,MLVPN or OpenVPN like this:
 ```
-DNAT        net     vpn:10.0.0.2      tcp     1-64999
-DNAT        net     vpn:10.0.0.2      udp     1-64999
+DNAT        net     vpn:$OMR_ADDR      tcp     1-64999
+DNAT        net     vpn:$OMR_ADDR      udp     1-64999
 ```
 
 And restart shorewall:

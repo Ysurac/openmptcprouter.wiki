@@ -1,7 +1,7 @@
 
 You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.
 
-This will not work on Scaleway VPS (they don't allow kernel changes).
+MPTCP will not work on Scaleway VPS (they don't allow kernel changes) but you can use MLVPN.
 
 Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
 Should work on most KVM VPS.

@@ -40,22 +40,9 @@ To only install MLVPN:
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64-mlvpn.sh | sh
 ```
 
-
-
 ### Files used by script
 
-All these files are downloaded by the script:
-* [debian9-x86_64.sh](http://www.openmptcprouter.com/server/debian9-x86_64.sh): The script
-* [config.json](http://www.openmptcprouter.com/server/config.json): shadowsocks config
-* [shadowsocks.conf](http://www.openmptcprouter.com/server/shadowsocks.conf): shadowsocks sysctl.d optimization and mptcp config
-* [openmptcprouter-shorewall.tar.gz](http://www.openmptcprouter.com/server/openmptcprouter-shorewall.tar.gz): shorewall default configuration
-* [openmptcprouter-shorewall6.tar.gz](http://www.openmptcprouter.com/server/openmptcprouter-shorewall6.tar.gz): shorewall6 default configuration
-* [glorytun-tcp-run](http://www.openmptcprouter.com/server/glorytun-tcp-run): script to run glorytun with configuration parameters
-* [glorytun-tcp@.service.in](http://www.openmptcprouter.com/server/glorytun-tcp@.service.in): glorytun systemd service
-* [glorytun.network](http://www.openmptcprouter.com/server/glorytun.network): glorytun systemd network
-* [tun0.glorytun](http://www.openmptcprouter.com/server/tun0.glorytun): glorytun default configuration
-
-All files are also available here: https://github.com/Ysurac/openmptcprouter-vps
+All files available here: https://github.com/Ysurac/openmptcprouter-vps
 
 
 # Manually

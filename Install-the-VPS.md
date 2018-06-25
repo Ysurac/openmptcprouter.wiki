@@ -19,7 +19,7 @@ or
 wget http://www.openmptcprouter.com/server/debian9-x86_64.sh
 sudo sh debian9-x86_64.sh
 ```
-Some options available before executing the script:
+Some options available for advanced users before executing the script:
 * ```OBFS=yes``` add ShadowSocks obfuscating support
 * ```MLVPN=yes``` for MLVPN support
 * ```OPENVPN=yes``` for OpenVPN TCP support

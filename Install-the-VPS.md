@@ -6,6 +6,8 @@ MPTCP will not work on OpenVZ but you can use MLVPN or Glorytun UDP if TUN modul
 Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
 Should work on most KVM VPS.
 
+Can't work on Scaleway VPS.
+
 Work with all dedicated server.
 
 ## Automatically

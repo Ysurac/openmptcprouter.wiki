@@ -10,7 +10,7 @@ Can't work on Scaleway VPS.
 
 Work with all dedicated server.
 
-## Automatically
+## Install or Update automatically
 ### On Debian 9 Stretch x86_64
 As root:
 ```sh
@@ -41,6 +41,8 @@ To only install MLVPN (in case you want to test this):
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64-mlvpn.sh | sh
 ```
+
+**To update, you have to run the script again**
 
 ### Files used by script
 

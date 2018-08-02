@@ -2,7 +2,7 @@
 ***
 Install
 * [Router Install](Router-install)
-* [VPS Install/Update](Install-Update-the-VPS)
+* [VPS Install/Update](Install-or-update-the-VPS)
 ***
 Configuration
 * [Minimum configuration](OpenMPTCProuter-configuration)

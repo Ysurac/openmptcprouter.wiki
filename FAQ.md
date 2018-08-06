@@ -23,3 +23,7 @@ Follow [Create image for unsupported platform](Create-image-for-unsupported-plat
 * **UDP is too slow, what can I do?**
 
 You can disable UDP redirection though ShadowSocks in *Services*->*ShadowSocks*->*Redir Rules* and set *ss-redir for UDP* to *unset*. This will use Glorytun VPN if enabled, else you Master WAN connection.
+
+* **Status say that *Multipath is blocked on the connection*, what can I do?**
+
+MPTCP is filtered somewhere on the network, so you can't use it. You can disable ShadowSocks and enable Glorytun UDP or MLVPN, they don't use MPTCP and can aggregate connection.

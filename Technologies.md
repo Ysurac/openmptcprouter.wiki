@@ -6,6 +6,9 @@ OpenMPTCP use:
 * [Glorytun](https://github.com/angt/glorytun)
 * [unbound](http://unbound.net/)
 * [nginx](http://www.nginx.org/)
+* [ndpi-filter](https://github.com/vel21ripn/nDPI)
+* [MLVPN](https://github.com/markfoodyburton/MLVPN/tree/new-reorder)
+* [SpeedtestC](https://github.com/mobrembski/SpeedTestC)
 
 OpenMPTCP add:
 * LuCI interface to Glorytun

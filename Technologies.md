@@ -19,3 +19,17 @@ OpenMPTCP add:
 * IPv6 support to shadowsocks-libev package and LuCI interface
 * Quota support with an interface
 * Connection tracker support with an interface
+
+**How this work ?**
+
+By default OpenMPTCProuter (OMR) use:
+* ShadowSocks-libev for TCP traffic between OMR and the VPS
+* Glorytun TCP for UDP and ICMP traffic
+Both use MPTCP to aggregate links connections.
+
+You can use:
+* Glorytun UDP, it support aggregation, without the need of MPTCP
+* MLVPN, support also aggregation, use UDP too, so doesn't use MPTCP
+* OpenVPN TCP that use MPTCP (but it's slower than default configuration)
+
+The VPS is needed to combine links connections and access Internet at full aggregated speed.

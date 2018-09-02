@@ -51,7 +51,8 @@ All files available here: https://github.com/Ysurac/openmptcprouter-vps
 
 
 # Manually
-It's not a supported way, you need to know what you are doing.
+
+**It's not a supported way, you need to know what you are doing.**
 
 ### On Debian 9 Stretch x86_64
 

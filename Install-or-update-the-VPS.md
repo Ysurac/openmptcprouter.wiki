@@ -10,8 +10,7 @@ Can't work on Scaleway VPS.
 
 Work with all dedicated server.
 
-## Install or Update automatically
-### Install on Debian 9 Stretch x86_64
+## Install on Debian 9 Stretch x86_64
 As root:
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64.sh | sh
@@ -42,66 +41,10 @@ To only install MLVPN (in case you want to test this):
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64-mlvpn.sh | sh
 ```
 
-### Update
+## Update
 To update, you have to run the script again. Keys will be preserved.
 
-### Files used by script
+## Files used by script
 
 All files available here: https://github.com/Ysurac/openmptcprouter-vps
 
-
-# Manually
-
-**It's not a supported way, you need to know what you are doing.**
-
-### On Debian 9 Stretch x86_64
-
-As root:
-```sh
-apt-get update
-apt-get install dirmngr
-apt-key adv --keyserver hkp://keys.gnupg.net --recv-keys 379CE192D401AB61
-echo 'deb http://dl.bintray.com/cpaasch/deb jessie main' >> /etc/apt/sources.list
-apt-get update
-apt-get install linux-mptcp
-sh -c 'printf "deb http://deb.debian.org/debian stretch-backports main" > /etc/apt/sources.list.d/stretch-backports.list'
-apt update
-apt -t stretch-backports install shadowsocks-libev
-```
-
-### Configure Shadowsocks
-
-In _/etc/shadowsocks-libev_:
-```json
-{
-    "server":["[::0]", "0.0.0.0"],
-    "server_port":65101,
-    "local_port":1081,
-    "password":"MySecretPassword",
-    "timeout":120,
-    "method":"aes-256-cfb",
-    "verbose":2,
-    "prefer_ipv6": true,
-    "fast_open": true,
-    "reuse_port": true,
-    "mptcp": true
-}
-```
-To optimize shadowsocks, as root:
-```sh
-wget -O /etc/sysctl.d/90-shadowsocks.conf https://www.openmptcprouter.com/server/shadowsocks.conf
-```
-This file use OLIA TCP congestion instead of Cubic, if you want to use olia:
-```sh
-echo mptcp_olia >> /etc/modules
-```
-
-### Add shadowsocks to boot
-
-As root:
-```sh
-systemctl disable shadowsocks-libev
-systemctl enable shadowsocks-libev-server@config.service
-```
-
-Now you can reboot.

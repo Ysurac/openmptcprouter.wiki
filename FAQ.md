@@ -27,3 +27,7 @@ You can disable UDP redirection though ShadowSocks in *Services*->*ShadowSocks*-
 * **Status say that *Multipath is blocked on the connection*, what can I do?**
 
 MPTCP is filtered somewhere on the network, so you can't use it. You can disable ShadowSocks and enable Glorytun UDP or MLVPN, they don't use MPTCP and can aggregate connection.
+
+* **I can't get IPv6 on my OVH VPS, why ?**
+
+Check that IPv6 is configured on the VPS. If not follow this doc: [https://docs.ovh.com/fr/public-cloud/configurer-ipv6/](https://docs.ovh.com/fr/public-cloud/configurer-ipv6/#appliquer-ipv6-sur-differentes-distributions_1)

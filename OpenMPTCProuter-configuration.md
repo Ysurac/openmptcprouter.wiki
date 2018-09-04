@@ -17,6 +17,7 @@ Go to menu **System -> OpenMPTCProuter -> Wizard**.
 
 ## Manual configuration
 
+**You should really use the wizard if you don't know what you are doing**
 
 Set wan1 to fixed IP `192.168.10.2`:
 ![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_155958.png)

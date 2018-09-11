@@ -9,11 +9,24 @@ You can download precompiled images from [https://www.openmptcprouter.com/](http
 Download the image, then copy it to a sdcard:
 
 ```sh
-gunzip omr-*.img.gz
+gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
 The Raspberry PI is then available at ip 192.168.100.1
+
+
+### For Banana PI BPI-R2
+
+Download the image, then copy it to a sdcard:
+
+```sh
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
+```
+
+The Banana PI BPI-R2 is then available at ip 192.168.100.1
+
 
 ### For Virtualbox
 Set one interface as a Intel PRO/1000 MT set to bridge with promiscous mode enabled.

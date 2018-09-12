@@ -8,8 +8,8 @@ You need to be under Linux with all tools needed to compile OpenWrt. This should
 To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
 
 ```
-git clone https://github.com/Ysurac/openmptcprouter-vps.git
-cd openmptcprouter-vps
+git clone https://github.com/Ysurac/openmptcprouter.git
+cd openmptcprouter
 OMR_TARGET="myplatform" ./build.sh
 ```
 Then select your arch in the menu and build it like this:

@@ -18,7 +18,7 @@ The Raspberry PI is then available at ip 192.168.100.1
 
 ### For Banana PI BPI-R2
 
-_Wifi is not yet supported and the build is experimental._
+_The build is experimental._
 
 Download the image, then copy it to a sdcard:
 

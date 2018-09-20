@@ -31,4 +31,4 @@ The Banana PI BPI-R2 is then available at ip 192.168.100.1
 
 
 ### For Virtualbox
-Set one interface as a Intel PRO/1000 MT set to bridge with promiscous mode enabled.
+Set one interface as **Server Intel PRO/1000 MT (82545EM)** set to bridge with promiscous mode enabled.

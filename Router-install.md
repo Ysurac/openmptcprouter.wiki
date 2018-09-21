@@ -20,6 +20,9 @@ The Raspberry PI is then available at ip 192.168.100.1
 
 _The build is experimental._
 
+WAN port is used as LAN port and WANs ports as LANs ports.
+EMMC image is not tested.
+
 Download the image, then copy it to a sdcard:
 
 ```sh

@@ -26,8 +26,8 @@ EMMC image is not tested.
 Download the image, then copy it to a sdcard:
 
 ```sh
-gunzip openmptcprouter-*.img.gz
-dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
+gunzip openmptcprouter-*.bin.gz
+dd bs=4M if=openmptcprouter-*.bin of=/dev/sdX conv=fsync
 ```
 
 The Banana PI BPI-R2 is then available at ip 192.168.100.1

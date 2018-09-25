@@ -7,7 +7,7 @@ Install
 Configuration
 * [Minimum configuration](OpenMPTCProuter-configuration)
 * [Port forwarding](Port-forwarding)
-* [VPN](VPN-over-OpenMPTCProuter)
+* [VPN over OMR](VPN-over-OpenMPTCProuter)
 ***
 [FAQ](FAQ)
 ***

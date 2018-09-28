@@ -18,7 +18,7 @@ The Raspberry PI is then available at ip 192.168.100.1
 
 ### For Banana PI BPI-R2
 
-_The build is experimental._
+_The build is experimental. Current status: https://github.com/Ysurac/openmptcprouter/issues/180_
 
 WAN port is used as LAN port and WANs ports as LANs ports.
 EMMC image is not tested.

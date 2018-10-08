@@ -3,10 +3,9 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 
 MPTCP will not work on OpenVZ but you can use MLVPN or Glorytun UDP if TUN module is available.
 
-Tested on OVH (limit to 100Mb/s) and Firstheberg VPS.
+Tested on OVH/Kimsufi (limit to 100Mb/s) and Firstheberg VPS.
 Should work on most KVM VPS.
-
-Can't work on Scaleway VPS.
+Work on Scaleway recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers).
 
 Work with all dedicated server.
 

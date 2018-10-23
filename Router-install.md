@@ -6,8 +6,10 @@ You can download precompiled images from [https://www.openmptcprouter.com/](http
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to RPI ethernet port.**
 
-Download the image, then copy it to a sdcard:
+Download the image, then copy it to a sdcard.
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
+You can also use this commands under Linux:
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
@@ -23,7 +25,10 @@ _The build is experimental. Current status: https://github.com/Ysurac/openmptcpr
 WAN port is used as LAN port and WANs ports as LANs ports.
 EMMC image is not tested.
 
-Download the image, then copy it to a sdcard:
+Download the image, then copy it to a sdcard.
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
+
+You can also use this commands under Linux:
 
 ```sh
 gunzip openmptcprouter-*.img.gz
@@ -42,7 +47,10 @@ You can find a way to use the VMware image here: https://github.com/Ysurac/openm
 
 
 ### For x86 and x86_64
-Image can also be copied to an HD with dd command.
+Image can also be copied to an HD.
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
+
+You can also use this commands under Linux:
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync

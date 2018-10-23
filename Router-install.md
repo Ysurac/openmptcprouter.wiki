@@ -26,8 +26,8 @@ EMMC image is not tested.
 Download the image, then copy it to a sdcard:
 
 ```sh
-gunzip openmptcprouter-*.bin.gz
-dd bs=4M if=openmptcprouter-*.bin of=/dev/sdX conv=fsync
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
 The Banana PI BPI-R2 is then available at ip 192.168.100.1
@@ -39,3 +39,11 @@ Set one interface as **Server Intel PRO/1000 MT (82545EM)** set to bridge with p
 
 ### For ESXI
 You can find a way to use the VMware image here: https://github.com/Ysurac/openmptcprouter/issues/87
+
+
+### For x86 and x86_64
+Image can also be copied to an HD with dd command.
+```sh
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
+```

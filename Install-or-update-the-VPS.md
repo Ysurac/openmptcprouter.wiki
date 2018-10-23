@@ -10,7 +10,9 @@ Should work on most KVM VPS (you need to be able to boot from local kernel).
 Work with all dedicated server.
 
 ## Install on Debian 9 Stretch x86_64
-As root:
+Connect with SSH on your server, using ssh command under Linux or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) under windows for example.
+
+Then, as root:
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian9-x86_64.sh | sh
 ```

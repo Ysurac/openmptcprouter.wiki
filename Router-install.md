@@ -7,6 +7,7 @@ You can download precompiled images from [https://www.openmptcprouter.com/](http
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to RPI ethernet port.**
 
 Download the image, then copy it to a sdcard.
+
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
 You can also use this commands under Linux:
@@ -26,6 +27,7 @@ WAN port is used as LAN port and WANs ports as LANs ports.
 EMMC image is not tested.
 
 Download the image, then copy it to a sdcard.
+
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
 You can also use this commands under Linux:
@@ -48,6 +50,7 @@ You can find a way to use the VMware image here: https://github.com/Ysurac/openm
 
 ### For x86 and x86_64
 Image can also be copied to an HD.
+
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
 You can also use this commands under Linux:

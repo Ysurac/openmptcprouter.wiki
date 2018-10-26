@@ -34,6 +34,6 @@ Check that IPv6 is configured on the VPS. If not follow this doc: [https://docs.
 
 * **I don't get a good speed, what can I check ?**
 
-- Check that your VPS have a bandwidth greater than the connections you want to aggregate.
-- Check that all CPU is not used on OpenMPTCProuter, you can use htop command with SSH
-- Check that all CPU is not used on the VPS side, you can install htop ```apt-get install htop``` and use it
+    * Check that your VPS have a bandwidth greater than the connections you want to aggregate.
+    * Check that all CPU is not used on OpenMPTCProuter, you can use htop command with SSH
+    * Check that all CPU is not used on the VPS side, you can install htop ```apt-get install htop``` and use it

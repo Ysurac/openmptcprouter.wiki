@@ -37,11 +37,6 @@ After install, keys are saved in ```/root/openmptcprouter_config.txt```
 
 If you want to redirect ports 1-64999 to OpenMPTCProuter, you need to uncomment last line of ```/etc/shorewall/rules```, you can then manage redirections from the router.
 
-To only install MLVPN (in case you want to test this):
-```sh
-wget -O - http://www.openmptcprouter.com/server/debian9-x86_64-mlvpn.sh | sh
-```
-
 ## Update
 To update, you have to run the script again. Keys will be preserved.
 

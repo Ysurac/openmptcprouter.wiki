@@ -1,7 +1,7 @@
 [Home](Home)
 ***
 Install
-* [Router Install](Router-install)
+* [Router Install/Update](Router-install)
 * [VPS Install/Update](Install-or-update-the-VPS)
 ***
 Configuration

@@ -3,7 +3,10 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsoc
 
 MPTCP will not work on OpenVZ but you can use MLVPN or Glorytun UDP if TUN module is available.
 
-Tested on [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (limit to 100Mb/s), [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s) and on [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s).
+Tested and working on:
+* [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (limit to 100Mb/s)
+* [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s)
+* [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked on this one
 
 Should work on most KVM VPS (you need to be able to boot from local kernel).
 

@@ -70,7 +70,7 @@ If you want to redirect ports 1-64999 to OpenMPTCProuter, you need to uncomment 
 
 
 ## Update
-To update, you have to run the script again. Keys will be preserved.
+To update, you have to download and run the script again. Keys will be preserved.
 
 ## Files used by script
 

@@ -9,6 +9,6 @@ If MPTCP is not supported, OpenMPTCProuter can also use [Multi-link VPN (MLVPN)]
 
 The image can be installed on x86, x86_64 with UEFI, Raspberry PI 2B/3B/3B+ and Banana PI BPI-R2.
  
-**A VPS with Debian 9 is also required.**
+**A VPS with Debian 9 or Ubuntu 18.04 LTS is also required.**
 
 ![](https://www.openmptcprouter.com/img/openmptcprouter.svg)

@@ -6,7 +6,7 @@ On my own tests, about 85.5Mb/s using modems connected via the ethernet port. Th
 
 * **How many interfaces can be used for MPTCP ?**
 
-The path-manager does not support more than 8 addresses per host.
+The path-manager does not support more than [8 addresses per host](https://github.com/multipath-tcp/mptcp/blob/mptcp_v0.94/net/mptcp/mptcp_fullmesh.c#L23).
 
 
 * **Inactive TCP session are killed/SSH timeout after 2 minutes**

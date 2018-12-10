@@ -7,7 +7,7 @@ OpenMPTCProuter use MultiPath TCP (MPTCP) to aggregate multiple Internet connect
 
 If MPTCP is not supported, OpenMPTCProuter can also use [Multi-link VPN (MLVPN)](https://github.com/markfoodyburton/MLVPN/commits/new-reorder) or [Glorytun UDP](https://github.com/angt/glorytun) with multipath support.
 
-The image can be installed on x86, x86_64 with UEFI, Raspberry PI 2B/3B/3B+ and Banana PI BPI-R2.
+The image can be installed on x86, x86_64 with UEFI, Raspberry PI 2B/3B/3B+, Linksys WRT3200ACM and Banana PI BPI-R2.
  
 **A VPS with Debian 9 or Ubuntu 18.04 LTS is also required.**
 

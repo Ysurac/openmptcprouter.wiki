@@ -18,12 +18,24 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 
 The Raspberry PI is then available at ip 192.168.100.1
 
+### For Linksys WRT3200ACM
+
+_The build is experimental. Need more testing..._
+
+WAN port is used as LAN port and LANs ports as WANs ports.
+
+To flash the image go to **Connectivity** → **Manual Update** and select factory image [*.img]. Once flash completes, router will reboot.
+
+More info on OpenWrt WRT3200ACM support [here](https://openwrt.org/toh/linksys/wrt_ac_series)
+
+The Linksys WRT3200ACM is then available at ip 192.168.100.1
+
 
 ### For Banana PI BPI-R2
 
 _The build is experimental. Current status: https://github.com/Ysurac/openmptcprouter/issues/180_
 
-WAN port is used as LAN port and WANs ports as LANs ports.
+WAN port is used as LAN port and LANs ports as WANs ports.
 EMMC image is not tested.
 
 Download the image, then copy it to a sdcard.

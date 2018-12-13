@@ -31,3 +31,8 @@ Edit local instance and enable it, then enable shadowsocks Redir Rules:
 ![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180220_140152.png)
 
 You can now set IP 192.168.100.1 as gateway of your clients or enable DHCP server on lan interface.
+
+## Set OpenMPTCProuter IP via SSH/Console
+``
+uci set network.lan.ipaddr='your-static-ip-address' && uci commit && reboot
+``

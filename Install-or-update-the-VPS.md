@@ -1,5 +1,5 @@
 
-You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel and [shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev) installed on the VPS.
+You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev), Glorytun, and a few services installed on the VPS. The VPS script will install and configure them  for you.
 
 MPTCP will not work on OpenVZ but you can use MLVPN or Glorytun UDP if TUN module is available.
 

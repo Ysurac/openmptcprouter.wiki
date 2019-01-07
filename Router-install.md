@@ -72,6 +72,8 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
 # Update
-2 choices:
-* Save the configuration **System->Backup/Flash Firmware->Backup->Generate archive**, write the latest image on the SD card, restore the configuration **System->Backup/Flash Firmware->Backup->Restore backup**
-* Download the image then use **System->Backup/Flash Firmware->Backup->Flash new firmware image**. Even with this you should backup your configuration.
+
+Save the configuration **System->Backup/Flash Firmware->Backup->Generate archive**. 
+Then 2 choices:
+* Write the latest image on the SD card, restore the configuration **System->Backup/Flash Firmware->Backup->Restore backup**
+* Download the image then use **System->Backup/Flash Firmware->Backup->Flash new firmware image** (this can fail, you really should backup your configuration).

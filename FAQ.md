@@ -3,6 +3,7 @@
 On my own tests, about 85.5Mb/s using modems connected via the ethernet port. The port is limited to 100Mb/s.
 ![](http://www.openmptcprouter.com/img/screenshots/Screenshot_20180322_100022.png)
 
+On a RPI3B+, with default settings, speed is limited to about 150Mb/s (due to CPU capacity).
 
 * **How many interfaces can be used for MPTCP ?**
 

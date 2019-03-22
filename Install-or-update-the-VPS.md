@@ -7,6 +7,7 @@ Tested and working on:
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (limit to 100Mb/s)
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s)
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked on this one
+* [Vultr](https://www.vultr.com) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
 
 Should work on most KVM VPS (you need to be able to boot from local kernel).
 

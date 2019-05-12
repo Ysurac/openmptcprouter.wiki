@@ -8,6 +8,7 @@ Configuration
 * [Minimum configuration](OpenMPTCProuter-configuration)
 * [Port forwarding](Port-forwarding)
 * [VPN over OMR](VPN-over-OpenMPTCProuter)
+* [Pi-hole on OMR VPS](Pi-hole)
 ***
 [FAQ](FAQ)
 ***

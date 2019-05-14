@@ -1,6 +1,6 @@
 # Install Pi-hole on VPS
 
-Since VPS script 0.993, to install Pi-hole on OpenMPTCProuter VPS, you have to use this script _(this configure Pi-hole to answer only on VPN interface)_: ```wget -O - http://www.openmptcprouter.com/server/omr-pihole.sh | sh```
+Since VPS script 0.993, to install Pi-hole on OpenMPTCProuter VPS, you have to use this script after using VPS script _(this configure Pi-hole to answer only on VPN interface)_: ```wget -O - http://www.openmptcprouter.com/server/omr-pihole.sh | sh```
 
 You can select any interface and set any IPs during Pi-hole configuration, this will be modified for OpenMPTCProuter at the end.
 

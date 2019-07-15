@@ -11,6 +11,8 @@ Tested and working on:
 
 Should work on most KVM VPS (you need to be able to boot from local kernel).
 
+**Can't work with LXC VPS** (or host need to have the MPTCP patched kernel).
+
 Work with all dedicated server.
 
 ## Install on Debian 9 Stretch x86_64

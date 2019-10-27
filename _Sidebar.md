@@ -13,5 +13,6 @@ Configuration
 [FAQ](FAQ)
 ***
 [unsupported platform](Create-image-for-unsupported-platform)
+[Snapshots](Snapshots)
 ***
 [Technologies](Technologies)

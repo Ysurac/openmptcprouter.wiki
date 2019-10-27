@@ -1,5 +1,5 @@
 
-You can test future releases but this is really unstable. No support on them.
+You can test future releases but this can be really unstable. No support on them.
 
 For the develop script:
 ```wget -O - http://www.openmptcprouter.com/server-test/debian9-x86_64.sh | sh```

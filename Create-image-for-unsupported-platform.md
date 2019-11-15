@@ -10,7 +10,7 @@ To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
 ```
 git clone https://github.com/Ysurac/openmptcprouter.git
 cd openmptcprouter
-OMR_TARGET="myplatform" ./build.sh
+OMR_TARGET="myplatform" OMR_FEED_SRC="master" ./build.sh
 ```
 Then select your arch in the menu and build it like this:
 ```

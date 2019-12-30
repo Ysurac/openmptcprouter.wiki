@@ -1,7 +1,7 @@
 
 You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev), Glorytun, and a few services installed on the VPS. The VPS script will install and configure them  for you.
 
-MPTCP will not work on OpenVZ but you can use MLVPN or Glorytun UDP if TUN module is available.
+MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
 
 Tested and working on:
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (limit to 100Mb/s)
@@ -9,7 +9,7 @@ Tested and working on:
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked
 * [Vultr](https://www.vultr.com) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
 
-Should work on most KVM VPS (you need to be able to boot from local kernel).
+Should work on most KVM VPS with at least 1024Mo RAM (you need to be able to boot from local kernel).
 
 **Can't work with LXC VPS** (or host need to have the MPTCP patched kernel).
 

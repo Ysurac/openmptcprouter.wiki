@@ -10,7 +10,8 @@ Configuration
 * [VPN over OMR](VPN-over-OpenMPTCProuter)
 * [Pi-hole on OMR VPS](Pi-hole)
 ***
-[FAQ](FAQ)
+* [FAQ](FAQ)
+* [Update RPI4 firmware](Update-RPI4-firmware)
 ***
 * [unsupported platform](Create-image-for-unsupported-platform)
 * [Snapshots](Snapshots)

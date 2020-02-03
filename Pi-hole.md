@@ -7,4 +7,4 @@ You can select any interface and set any IPs during Pi-hole configuration, this 
 **Don't apply Pi-hole firewall rules.**
 
 To use Pi-hole in OpenMPTCProuter, you need to 'Save & Apply' the wizard again in System->OpenMPTCProuter.
-Web interface will be available on 10.255.255.1 if you use Glorytun TCP, 10.255.255.2 if you use Glorytun UDP.
+Web interface will be available on 10.255.255.1 if you use Glorytun TCP, 10.255.254.1 if you use Glorytun UDP.

@@ -16,6 +16,8 @@ Should work on most KVM VPS with at least 1024Mo RAM (you need to be able to boo
 Work with all dedicated server.
 
 ## Install on Debian 10 Buster x86_64
+**(recommended)**
+
 Connect with SSH on your server, using ssh command under Linux or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) under windows for example.
 
 Then, as root:

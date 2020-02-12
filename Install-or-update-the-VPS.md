@@ -18,6 +18,8 @@ Work with all dedicated server.
 ## Install on Debian 10 Buster x86_64
 **(recommended)**
 
+If you want IPv6, configure it on the server before running the script.
+
 Connect with SSH on your server, using ssh command under Linux or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) under windows for example.
 
 Then, as root:
@@ -51,6 +53,9 @@ After install, keys are saved in ```/root/openmptcprouter_config.txt```
 
 
 ## Install on Ubuntu Server 18.04 x86_64
+
+If you want IPv6, configure it on the server before running the script.
+
 Connect with SSH on your server, using ssh command under Linux or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) under windows for example.
 
 Then, as root:

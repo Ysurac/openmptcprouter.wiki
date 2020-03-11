@@ -2,10 +2,14 @@ You need to have Glorytun configured on OpenMPTCProuter. If you want to do this 
 
 
 # Redirect all ports from VPS to OpenMPTCProuter
-(this is only needed if you want to redirect all ports)
+
+_(this is only needed if you want to redirect all ports)_
+
 Use the checkbox in **System**->**OpenMPTCProuter** then *Advanced settings* tab.
 
+
 # OpenMPTCProuter configuration
+
 Example to redirect port 80 from the VPS to the IP 192.168.100.3 on the network:
 
 First we have to forward the port. Add a new forward rule:

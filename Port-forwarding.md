@@ -1,4 +1,4 @@
-You need to have a VPN set on OpenMPTCProuter (it's the defaultà).
+You need to have a VPN set on OpenMPTCProuter (it's the default).
 
 # Redirect all ports from VPS to OpenMPTCProuter
 

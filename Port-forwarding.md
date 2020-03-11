@@ -1,5 +1,4 @@
-You need to have Glorytun configured on OpenMPTCProuter. If you want to do this manually follow this [guide](https://github.com/Ysurac/openmptcprouter/wiki/Glorytun-configuration).
-
+You need to have a VPN set on OpenMPTCProuter (it's the defaultà).
 
 # Redirect all ports from VPS to OpenMPTCProuter
 

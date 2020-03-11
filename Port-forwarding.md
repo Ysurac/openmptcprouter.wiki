@@ -2,6 +2,7 @@ You need to have Glorytun configured on OpenMPTCProuter. If you want to do this 
 
 
 # Redirect all ports from VPS to OpenMPTCProuter
+(this is only needed if you want to redirect all ports)
 Use the checkbox in **System**->**OpenMPTCProuter** then *Advanced settings* tab.
 
 # OpenMPTCProuter configuration
@@ -11,6 +12,8 @@ First we have to forward the port. Add a new forward rule:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_143605.png)
 Configure it like this:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_143626.png)
+
+Port will be automatically redirected from the server to the router.
 
 It's a webserver, we need SNAT here. A a new SNAT rule:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144105.png)

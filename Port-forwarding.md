@@ -17,7 +17,7 @@ First we have to forward the port. Add a new forward rule:
 Configure it like this:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_143626.png)
 
-Port will be automatically redirected from the server to the router.
+**Port will be automatically redirected from the server to the router.**
 
 It's a webserver, we need SNAT here. A a new SNAT rule:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144105.png)

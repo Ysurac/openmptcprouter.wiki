@@ -8,7 +8,7 @@ Tested and working on:
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s) (FRANCE)
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked (FRANCE)
 * [Vultr](https://www.vultr.com) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
-* [Milkywan](https://milkywan.fr) IPv4 option is required for now (FRANCE)
+* [Milkywan](https://milkywan.fr) IPv4 option is required for now (No bandwidth limit port speed 10Gb/s) (FRANCE)
 
 Should work on most KVM VPS with at least 1024Mo RAM (you need to be able to boot from local kernel).
 

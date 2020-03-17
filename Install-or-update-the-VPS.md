@@ -5,9 +5,10 @@ MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is avai
 
 Tested and working on:
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (limit to 100Mb/s)
-* [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s)
-* [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked
+* [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s) (FRANCE)
+* [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked (FRANCE)
 * [Vultr](https://www.vultr.com) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
+* [Milkywan](https://milkywan.fr) IPv4 option is required for now (FRANCE)
 
 Should work on most KVM VPS with at least 1024Mo RAM (you need to be able to boot from local kernel).
 

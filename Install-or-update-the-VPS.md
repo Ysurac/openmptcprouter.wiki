@@ -16,7 +16,7 @@ Tested and working on:
 
 The VPS/server need to have the lowest latency as possible with your connections.
 
-Should work on most KVM VPS (you need to be able to boot from local kernel) with at least 1024Mo RAM.
+Should work on most x86_64 KVM VPS (you need to be able to boot from local kernel) with at least 1024Mo RAM.
 
 **Can't work with LXC VPS** (or host need to have the MPTCP patched kernel).
 

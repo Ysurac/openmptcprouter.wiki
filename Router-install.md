@@ -79,4 +79,4 @@ Then 2 choices:
 * Write the latest image on the SD card, restore the configuration **System->Backup/Flash Firmware->Backup->Restore backup**
 * Download the image then use **System->Backup/Flash Firmware->Backup->Flash new firmware image** (this can fail, you really should backup your configuration).
 
-**Doesn't update packages via the interfaces, current packages are from OpenWRT snapshot and this can break everything.**
+**Don't update packages via the interfaces, current packages are from OpenWRT snapshot and this can break everything.**

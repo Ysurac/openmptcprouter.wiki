@@ -5,7 +5,7 @@ You need to be under Linux with all tools needed to compile OpenWrt. This should
 ```apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk zlib1g-dev busybox```
 
 
-To test on any other platform (supported by OpenWrt with kernel 4.9 or 4.14):
+To test on any other platform (supported by OpenWrt with kernel 5.4):
 
 ```
 git clone https://github.com/Ysurac/openmptcprouter.git

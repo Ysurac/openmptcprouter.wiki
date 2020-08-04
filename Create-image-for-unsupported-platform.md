@@ -2,7 +2,7 @@
 
 You need to be under Linux with all tools needed to compile OpenWrt. This should be enough for Debian:
 
-```apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk zlib1g-dev busybox```
+```apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk zlib1g-dev busybox curl```
 
 
 To test on any other platform (supported by OpenWrt with kernel 5.4):

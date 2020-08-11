@@ -36,7 +36,7 @@ wget -O - https://www.openmptcprouter.com/server/debian10-x86_64.sh | sh
 or
 ```sh
 wget https://www.openmptcprouter.com/server/debian10-x86_64.sh
-sudo sh debian10-x86_64.sh
+sh debian10-x86_64.sh
 ```
 
 This will install and configure mptcp kernel, shadowsocks, glorytun and shorewall (as firewall).
@@ -67,7 +67,7 @@ wget -O - https://www.openmptcprouter.com/server/ubuntu18.04-x86_64.sh | sh
 or
 ```sh
 wget https://www.openmptcprouter.com/server/ubuntu18.04-x86_64.sh
-sudo sh ubuntu18.04-x86_64.sh
+sh ubuntu18.04-x86_64.sh
 ```
 
 This will install and configure mptcp kernel, shadowsocks, glorytun and shorewall (as firewall).
@@ -96,7 +96,7 @@ wget -O - https://www.openmptcprouter.com/server/debian9-x86_64.sh | sh
 or
 ```sh
 wget https://www.openmptcprouter.com/server/debian9-x86_64.sh
-sudo sh debian9-x86_64.sh
+sh debian9-x86_64.sh
 ```
 
 This will install and configure mptcp kernel, shadowsocks, glorytun and shorewall (as firewall).

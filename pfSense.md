@@ -17,4 +17,5 @@ On OpenMPTCProuter, add static route(s) to your LAN network(s).
 If you need port forwarding, redirect the needed ports to the target LAN hosts on OpenMPTCProuter, then add a _Pass WAN_ firewall rule on pfSense to allow inbound traffic to the target host and port.
 
 
-Source: https://github.com/Ysurac/openmptcprouter/issues/1132#issuecomment-672755457
+
+_Source: https://github.com/Ysurac/openmptcprouter/issues/1132#issuecomment-672755457_

@@ -1,4 +1,4 @@
-# On RPI
+# An Access Point on RPI
 
 In Network->Wifi menu:
 ![](http://www.openmptcprouter.com/img/wifi/Screenshot_20200507_225036.png)

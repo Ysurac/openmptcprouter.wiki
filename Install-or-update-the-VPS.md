@@ -10,7 +10,7 @@ Tested and working on:
 * [Milkywan](https://milkywan.fr) IPv4 option is required for now (No bandwidth limit port speed 10Gb/s) (FRANCE)
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (100Mb/s-2Gb/s)
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked (FRANCE)
-* [Vultr](https://www.vultr.com) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
+* [Vultr](https://www.vultr.com/?ref=7979291) Cloud Compute VC2 (limited bandwidth, port speed 1Gb/s) some ports are blocked : https://www.vultr.com/docs/what-ports-are-blocked
 
 
 

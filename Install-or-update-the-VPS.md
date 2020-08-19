@@ -7,6 +7,7 @@ Tested and working on:
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s) (FRANCE)
 * [Google Cloud Platform](https://cloud.google.com/) port range 0-65535 in UDP and TCP must be opened
+* [Hetzner](https://www.hetzner.com/) Bandwidth limit to 20TB (GERMANY, FINLAND)
 * [Milkywan](https://milkywan.fr) IPv4 option is required for now (No bandwidth limit port speed 10Gb/s) (FRANCE)
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (100Mb/s-2Gb/s)
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled (100-400Mb/s) all ports used by SMTP are blocked by default, can be unblocked (FRANCE)

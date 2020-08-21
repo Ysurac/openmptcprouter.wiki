@@ -11,6 +11,7 @@ Configuration
 * [Pi-hole on OMR VPS](Pi-hole)
 * [Wifi](Configure-Wifi)
 * [pfSense](pfSense)
+* [VPS Multi IPS](VPS-Multi-IPs)
 ***
 * [FAQ](FAQ)
 * [Update RPI4 firmware](Update-RPI4-firmware)

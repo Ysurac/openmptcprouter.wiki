@@ -12,6 +12,7 @@ Configuration
 * [Wifi](Configure-Wifi)
 * [pfSense](pfSense)
 * [VPS Multi IPS](VPS-Multi-IPs)
+* [Custom DNS](Custom-DNS)
 ***
 * [FAQ](FAQ)
 * [Update RPI4 firmware](Update-RPI4-firmware)

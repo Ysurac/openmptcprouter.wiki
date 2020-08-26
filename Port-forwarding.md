@@ -22,3 +22,10 @@ It's a webserver, we need SNAT here. A a new SNAT rule:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144105.png)
 Configure it like this:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144120.png)
+
+
+# Debug
+
+* Check on the VPS in ```/etc/shorewall/rules``` that rules you set are available
+* Check on the VPS in ```/etc/shorewall/params.vpn``` that OMR_ADDR is the router side VPN IP (10.255.255.2 for glorytun TCP, the default VPN)
+* Check on the router if packets are coming on port 8080 from the VPN for example: ```tcpdump -i tun0 port 8080```

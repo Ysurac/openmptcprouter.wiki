@@ -14,8 +14,10 @@ Default user _root_ with empty password.
 
 ## Wizard
 Go to menu **System -> OpenMPTCProuter -> Wizard**.
+Use Server IP and the key you get at end of the server install script.
 
 As wan1 gateway set `192.168.10.1` and IP `192.168.10.2` (IPv4 netmask `255.255.255.0`)
+
 As wan2 gateway set `192.168.11.1` and IP `192.168.11.2` (IPv4 netmask `255.255.255.0`)
 
 ## Manual configuration

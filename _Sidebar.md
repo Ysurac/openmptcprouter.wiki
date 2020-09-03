@@ -11,7 +11,7 @@ Configuration
 * [Pi-hole on OMR VPS](Pi-hole)
 * [Wifi](Configure-Wifi)
 * [pfSense](pfSense)
-* [VPS Multi IPS](VPS-Multi-IPs)
+* [VPS Multi IPs](VPS-Multi-IPs)
 * [Custom DNS](Custom-DNS)
 ***
 * [FAQ](FAQ)

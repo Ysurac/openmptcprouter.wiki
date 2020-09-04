@@ -12,9 +12,14 @@ git clone https://github.com/Ysurac/openmptcprouter.git
 cd openmptcprouter
 OMR_TARGET="myplatform" OMR_FEED_SRC="master" ./build.sh
 ```
+
+The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
+
 Then select your arch in the menu and build it like this:
 ```
 cd myplatform/source
 make menuconfig 
 make -j6
 ```
+
+When finished, files are located in the directory ```source/bin```.

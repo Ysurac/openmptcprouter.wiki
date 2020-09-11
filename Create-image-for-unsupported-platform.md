@@ -13,6 +13,8 @@ cd openmptcprouter
 OMR_TARGET="myplatform" OMR_FEED_SRC="master" ./build.sh
 ```
 
+_If the platform already exist, replace myplatform by the platform name like x86_64. Check config-xxx files to find platforms where xxx is the supported platform name._
+
 The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 
 Then select your arch in the menu and build it like this:

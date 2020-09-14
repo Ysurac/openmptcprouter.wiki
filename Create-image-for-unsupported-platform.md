@@ -10,6 +10,7 @@ To test on any other platform (supported by OpenWrt with kernel 5.4):
 ```
 git clone https://github.com/Ysurac/openmptcprouter.git
 cd openmptcprouter
+git checkout master
 OMR_TARGET="myplatform" OMR_FEED_SRC="master" ./build.sh
 ```
 

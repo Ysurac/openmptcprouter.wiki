@@ -2,6 +2,8 @@
 
 You can download precompiled images from [https://www.openmptcprouter.com/](https://www.openmptcprouter.com/)
 
+_sysupgrade_ images are for upgrade, for a first installation use _factory_ image.
+
 ### For Raspberry PI 2/3/4
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to RPI ethernet port.**

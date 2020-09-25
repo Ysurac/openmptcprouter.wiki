@@ -2,7 +2,7 @@ You need to have a VPN set on OpenMPTCProuter (Glorytun TCP by default).
 
 # Redirect all ports from VPS to OpenMPTCProuter
 
-_(this is only needed if you want to redirect all ports)_
+**This is only needed if you want to redirect all ports. You shouldn't do that.**
 
 Use the checkbox in **System**->**OpenMPTCProuter** then *Advanced settings* tab.
 

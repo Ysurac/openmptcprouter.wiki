@@ -10,5 +10,5 @@ The rule to block access to Proxy:
 
 The rule to block access to VPN/Direct:
 
-![](https://www.openmptcprouter.com/img/fwblock/Screenshot_20200910_152712.png)
+![](https://www.openmptcprouter.com/img/fwblock/Screenshot_20201005_095548.png)
 

@@ -14,6 +14,7 @@ Configuration
 * [VPS Multi IPs](VPS-Multi-IPs)
 * [Custom DNS](Custom-DNS)
 * [Block client Internet access](Block-client-Internet-access)
+* [Disable IPv6 on Freebox OS](Disable-IPv6-on-Freebox-OS)
 ***
 * [FAQ](FAQ)
 * [Update RPI4 firmware](Update-RPI4-firmware)

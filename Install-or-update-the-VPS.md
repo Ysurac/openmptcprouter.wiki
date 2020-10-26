@@ -4,7 +4,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-l
 MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
 
 Tested and working on (in alphabetical order):
-* [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (ITALIA, CZECH REPUBLIC, FRANCE, GERMANY, UNITED KINGDOM, POLAND)
+* [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (IT, CZ, FR, DE, UK, PL)
 * [Digital Ocean](https://m.do.co/c/459e3382ecf8) (some transfer limits)
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (limit to 200Mb/s) (FRANCE)

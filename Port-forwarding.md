@@ -6,8 +6,13 @@ You need to have a VPN set on OpenMPTCProuter (Glorytun TCP by default).
 
 Use the checkbox in **System**->**OpenMPTCProuter** then *Advanced settings* tab.
 
+# Redirect port via V2Ray reverse proxy on OpenMPTCProuter
 
-# OpenMPTCProuter configuration
+**You must have v2ray selected as proxy in System->Wizard and advanced settings checkbox.**
+
+This can only be used for TCP and/or UDP forwarding: [Port forwarding using V2Ray](Port-forwarding-using-v2ray)
+
+# Redirect port via VPN on OpenMPTCProuter
 
 Example to redirect port 80 from the VPS to the IP 192.168.100.3 on the network:
 

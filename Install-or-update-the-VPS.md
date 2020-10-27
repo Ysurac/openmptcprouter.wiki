@@ -26,7 +26,7 @@ Should work on most x86_64 KVM VPS (you need to be able to boot from local kerne
 
 Work with all dedicated server.
 
-## Install on Debian 10 Buster x86_64
+## Install/Update on Debian 10 Buster x86_64
 **(recommended)**
 
 If you want IPv6, configure it on the server before running the script.
@@ -59,7 +59,7 @@ After install, keys are saved in ```/root/openmptcprouter_config.txt```
 
 **VPS MUST be rebooted after installation.**
 
-## Install on Ubuntu Server 20.04 x86_64
+## Install/Update on Ubuntu Server 20.04 x86_64
 
 If you want IPv6, configure it on the server before running the script.
 

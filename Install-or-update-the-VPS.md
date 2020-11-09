@@ -4,6 +4,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-l
 MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
 
 Tested and working on (in alphabetical order):
+* [Amazon AWS](https://aws.amazon.com) Only Debian 10 Buster AMI is working for now (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
 * [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (IT, CZ, FR, DE, UK, PL)
 * [Digital Ocean](https://m.do.co/c/459e3382ecf8) (some transfer limits)
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_

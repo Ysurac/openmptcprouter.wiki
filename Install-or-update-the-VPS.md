@@ -4,12 +4,12 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-l
 MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
 
 Tested and working on (in alphabetical order):
-* [Amazon AWS](https://aws.amazon.com) (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
+* [Amazon AWS](https://aws.amazon.com) port range 0-65535 in UDP, TCP and ICMP must be opened (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
 * [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (IT, CZ, FR, DE, UK, PL)
 * [Digital Ocean](https://m.do.co/c/459e3382ecf8) (some transfer limits)
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (no transfer limit, speed limited to 200Mb/s) (FRANCE)
-* [Google Cloud Platform](https://cloud.google.com/) port range 0-65535 in UDP and TCP must be opened
+* [Google Cloud Platform](https://cloud.google.com/) port range 0-65535 in UDP, TCP and ICMP must be opened
 * [Hetzner](https://www.hetzner.com/) Transfer limit to 20TB (GERMANY, FINLAND)
 * [Hostworld](https://hostworld.uk/) no transfer limit (UK, US)
 * [Milkywan](https://milkywan.fr) IPv4 option is required for now (No traffic limit, port speed 10Gb/s) (FRANCE)

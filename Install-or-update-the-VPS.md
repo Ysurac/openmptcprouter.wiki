@@ -13,6 +13,7 @@ Tested and working on (in alphabetical order):
 * [Hetzner](https://www.hetzner.com/) Transfer limit to 20TB (DE, FI)
 * [Hostworld](https://hostworld.uk/) no transfer limit (UK, US)
 * [Milkywan](https://milkywan.fr) IPv4 option is required for now (No traffic limit, port speed 10Gb/s) (FR)
+* [MVPS](https://www.mvps.net/) some SMTP limits (transfer limit from 3TB to 60TB, speed limited to 70Mb/s or 100Mb/s) (DE, FR, GR, NL, SE, UK)
 * [OVH](https://www.ovh.com/fr/vps/vps-ssd.xml)/[Kimsufi](https://www.kimsufi.com/fr/vps-ssd.xml) (no transfer limit, speed limited to 100Mb/s-2Gb/s) (FR, CA, PL, DE, UK, AU, SG)
 * [Scaleway](https://www.scaleway.com/virtual-cloud-servers/) recent VPS Virtual SSD Cloud Servers (not BareMetal SSD Cloud Servers and not Arm) with local boot enabled, all ports used by SMTP are blocked by default, can be unblocked (No traffic limit, speed limited to 100-400Mb/s) (FR)
 * [Tiktalik](https://tiktalik.com) (transfer limit 2TB, speed limited to 100Mb/s) (PL)

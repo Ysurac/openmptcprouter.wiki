@@ -14,7 +14,7 @@ This can only be used for TCP and/or UDP forwarding: [Port forwarding using V2Ra
 
 # Redirect port via VPN on OpenMPTCProuter
 
-Example to redirect port 80 from the VPS to the IP 192.168.100.3 on the network:
+Example to redirect port 80 from the VPS to the IP 192.168.100.16 on the network:
 
 First we have to forward the port. Add a new forward rule in Network->Firewall:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_143605.png)

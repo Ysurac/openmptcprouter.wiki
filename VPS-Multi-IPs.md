@@ -1,3 +1,5 @@
+**Only Shadowsocks proxy is supported for now with multi IPs.**
+
 If there is multiples public IP on the VPS, in Services->Shadowsocks-libev, "Rules" tab you should see something like this:
 
 ![](https://www.openmptcprouter.com/img/multiip/Screenshot_20200821_125844.png)

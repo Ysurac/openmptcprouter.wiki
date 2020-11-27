@@ -18,7 +18,7 @@ _If the platform already exist, replace myplatform by the platform name like x86
 
 The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 
-Then select your arch in the menu and build it like this:
+If it's a not yet supported platform, select your arch in the menu and build it like this:
 ```
 cd myplatform/source
 make menuconfig 

@@ -23,9 +23,9 @@ Configure it like this:
 
 **Port will be automatically redirected from the server to the router.**
 
-It's a webserver, we need SNAT here. A a new SNAT rule:
+If you want to redirect to a webserver, we need SNAT here. Add a new SNAT rule:
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144105.png)
-Configure it like this:
+Configure it like this (192.168.100.16 is the destination here):
 ![](http://www.openmptcprouter.com/img/forward/Screenshot_20200311_144120.png)
 
 

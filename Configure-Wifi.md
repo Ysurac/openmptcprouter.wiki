@@ -1,4 +1,5 @@
 # An Access Point on RPI
+_This documentation work with any architecture that have only one ethernet port and MacVLAN is used._
 
 In Network->Wifi menu:
 ![](http://www.openmptcprouter.com/img/wifi/Screenshot_20200507_225036.png)

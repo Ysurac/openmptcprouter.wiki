@@ -2,7 +2,7 @@
 ***
 * [Tutorials](Tutorials)
 ***
-Install
+[Install](Install)
 * [Router Install/Update](Router-install)
 * [VPS Install/Update](Install-or-update-the-VPS)
 ***

@@ -53,6 +53,36 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 
 The Banana PI BPI-R2 is then available at ip 192.168.100.1
 
+### For NanoPI RS2
+
+**You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to NanoPI WAN port.**
+
+Download the image, then copy it to a sdcard.
+
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
+
+You can also use this commands under Linux:
+```sh
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
+```
+
+The NanoPI is then available at ip 192.168.100.1
+
+### For Espressobin v7
+
+Download the image, then copy it to a sdcard.
+
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
+
+You can also use this commands under Linux:
+```sh
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
+```
+
+The Espressobin is then available at ip 192.168.100.1
+
 
 ### For Virtualbox
 Set one interface as **Server Intel PRO/1000 MT (82545EM)** set to bridge with promiscous mode enabled.

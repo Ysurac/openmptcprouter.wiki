@@ -67,6 +67,7 @@ After install, keys are saved in ```/root/openmptcprouter_config.txt```
 **VPS MUST be rebooted after installation.**
 
 ## Install/Update on Ubuntu Server 20.04 x86_64
+**(Are you sure you don't want to use Debian ?)**
 
 If you want IPv6, configure it on the server before running the script.
 

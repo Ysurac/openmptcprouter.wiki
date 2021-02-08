@@ -6,7 +6,7 @@ MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is avai
 Tested and working on (in alphabetical order):
 * [Amazon AWS](https://aws.amazon.com) port range 0-65535 in UDP, TCP and ICMP must be opened (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
 * [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (IT, CZ, FR, DE, UK, PL)
-* [BuyVM](https://buyvm.net/) no transfer limit, speed limited to 1000Mb/s (US, LU)
+* [BuyVM](https://buyvm.net/) (no transfer limit, speed limited to 1000Mb/s) (US, LU)
 * [Digital Ocean](https://m.do.co/c/459e3382ecf8) (some transfer limits) (US, NL, SG, UK, DE, CA, IN)
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_
 * [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (no transfer limit, speed limited to 200Mb/s) (FR)

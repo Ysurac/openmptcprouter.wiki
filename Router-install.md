@@ -103,6 +103,37 @@ gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
+### For EdgeRouter X
+Download a minimal install image: [http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar](http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar)
+```
+# scp /path/to/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar ubnt@192.168.1.1:/tmp/
+# ssh ubnt@192.168.1.1
+ubnt@ubnt:/$ add system image /tmp/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar
+Checking upgrade image...Done
+Preparing to upgrade...Done
+Copying upgrade image.../usr/bin/ubnt-upgrade: line 509: [: too many arguments
+Done
+Removing old image...Done
+Checking upgrade image...Done
+Copying config data...Done
+Finishing upgrade...Done
+Upgrade completed
+
+ubnt@ubnt:/$ show system image
+The system currently has the following image(s) installed:
+ramips Bleeding Edge r7911 (default boot) 
+v1.7.1.4821926.151103.1114 (running image) 
+A reboot is needed to boot default image
+
+ubnt@ubnt:/$ reboot
+```
+Then download OpenMPTCProuter install image and update the router:
+```
+# scp /path/to/openmptcprouter-v0.58-ramips-mt7621-ubnt-erx-initramfs-kernel.bin root@192.168.1.1:/tmp/
+# ssh root@192.168.1.1
+root@OpenWrt:/$ sysupgrade -n /tmp/openmptcprouter-v0.58-ramips-mt7621-ubnt-erx-initramfs-kernel.bin
+```
+
 # Update
 
 Save the configuration **System->Backup/Flash Firmware->Backup->Generate archive**.

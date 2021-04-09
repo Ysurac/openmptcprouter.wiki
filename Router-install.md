@@ -127,11 +127,11 @@ A reboot is needed to boot default image
 
 ubnt@ubnt:/$ reboot
 ```
-Then download OpenMPTCProuter install image and update the router:
+Then download OpenMPTCProuter sysupgrade image and update the router:
 ```
-# scp /path/to/openmptcprouter-v0.58-ramips-mt7621-ubnt-erx-initramfs-kernel.bin root@192.168.1.1:/tmp/
+# scp /path/to/openmptcprouter-v0.58-ramips-mt7621-ubnt_edgerouter-x-squashfs-sysupgrade.bin root@192.168.1.1:/tmp/
 # ssh root@192.168.1.1
-root@OpenWrt:/$ sysupgrade -F -n /tmp/openmptcprouter-v0.58-ramips-mt7621-ubnt-erx-initramfs-kernel.bin
+root@OpenWrt:/$ sysupgrade -F -n /tmp/openmptcprouter-v0.58-ramips-mt7621-ubnt_edgerouter-x-squashfs-sysupgrade.bin
 ```
 
 # Update

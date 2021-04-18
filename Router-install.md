@@ -127,7 +127,7 @@ A reboot is needed to boot default image
 
 ubnt@ubnt:/$ reboot
 ```
-Interface is available on eth2 after reboot (or eth0?).
+SSH is available on eth2 after reboot (or eth0?).
 Then download OpenMPTCProuter sysupgrade image and update the router:
 ```
 # scp /path/to/openmptcprouter-v0.58-ramips-mt7621-ubnt_edgerouter-x-squashfs-sysupgrade.bin root@192.168.1.1:/tmp/

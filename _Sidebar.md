@@ -17,6 +17,7 @@ Configuration
 * [Custom DNS](Custom-DNS)
 * [Block client Internet access](Block-client-Internet-access)
 * [Disable IPv6 on Freebox OS](Disable-IPv6-on-Freebox-OS)
+* [OpenWrt Doc](https://openwrt.org/docs/start)
 ***
 * [FAQ](FAQ)
 * [Update RPI4 firmware](Update-RPI4-firmware)

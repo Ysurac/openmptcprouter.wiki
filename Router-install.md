@@ -93,7 +93,7 @@ You can find a way to use the VMware image here: https://github.com/Ysurac/openm
 
 
 ### For x86 and x86_64
-Image can also be copied to an HD.
+Image can also be copied to a HD or an USB key.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 

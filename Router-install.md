@@ -91,6 +91,8 @@ Set one interface as **Server Intel PRO/1000 MT (82545EM)** set to bridge with p
 ### For ESXI
 You can find a way to use the VMware image here: https://github.com/Ysurac/openmptcprouter/issues/87
 
+### For Proxmox
+You can use this tutorial, by replacing OpenWrt image by OpenMPTCProuter image: https://www.jwtechtips.top/how-to-install-openwrt-in-proxmox/
 
 ### For x86 and x86_64
 Image can also be copied to a HD or an USB key.

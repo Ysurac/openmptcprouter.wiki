@@ -39,6 +39,6 @@ Check that IPv6 is configured on the VPS. If not follow this doc: [https://docs.
 
 You can get them with the command: ```logread```
 
-* Cisco ASA can block Multipath TCP
+* **Cisco ASA can block Multipath TCP**
 
 More info: [https://github.com/Ysurac/openmptcprouter/issues/851#issuecomment-592708069](https://github.com/Ysurac/openmptcprouter/issues/851#issuecomment-592708069)

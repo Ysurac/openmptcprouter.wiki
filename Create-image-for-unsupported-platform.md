@@ -14,7 +14,9 @@ To test on any other platform (supported by OpenWrt with kernel 5.4), as user:
 # OMR_TARGET="myplatform" OMR_FEED_SRC="master" ./build.sh
 ```
 
-_If the platform already exist, replace myplatform by the platform name like x86_64. Check config-xxx files to find platforms where xxx is the supported platform name._
+_If the platform already exist, replace myplatform by the platform name like x86_64. Check config-xxx files to find platforms where xxx is the supported platform name._ 
+
+_OMR_FEED_SRC="master" use master branch of OpenMPTCProuter, you can omit it to use develop branch_
 
 The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 

@@ -1,11 +1,11 @@
 **Any platform where images are not generated are unsupported platform. No support for any of them. This may or may not work**
 
-You need to be under Linux with all tools needed to compile OpenWrt. This should be enough for Debian:
+You need to be under Linux with all tools needed to compile OpenWrt. This should be enough for Debian, as root:
 
-```apt-get install busybox curl rsync build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip zlib1g-dev lib32gcc1 libc6-dev-i386 subversion flex uglifyjs git-core gcc-multilib p7zip p7zip-full msmtp libssl-dev texinfo libglib2.0-dev xmlto qemu-utils upx libelf-dev autoconf automake libtool autopoint device-tree-compiler wget```
+```# apt-get install busybox curl rsync build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip zlib1g-dev lib32gcc1 libc6-dev-i386 subversion flex uglifyjs git-core gcc-multilib p7zip p7zip-full msmtp libssl-dev texinfo libglib2.0-dev xmlto qemu-utils upx libelf-dev autoconf automake libtool autopoint device-tree-compiler wget```
 
 
-To test on any other platform (supported by OpenWrt with kernel 5.4):
+To test on any other platform (supported by OpenWrt with kernel 5.4), as normal user:
 
 ```
 git clone https://github.com/Ysurac/openmptcprouter.git
@@ -18,7 +18,7 @@ _If the platform already exist, replace myplatform by the platform name like x86
 
 The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 
-If it's a not yet supported platform, select your arch in the menu and build it like this:
+If it's a not yet supported platform, select your arch in the menu and build it like this, as normal user:
 ```
 cd myplatform/source
 make menuconfig 

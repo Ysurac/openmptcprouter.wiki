@@ -4,6 +4,7 @@
 _**Official site: https://www.openmptcprouter.com/**_
 
 OpenMPTCProuter use MultiPath TCP (MPTCP) to aggregate multiple Internet connections (4G,ADSL,VDSL,fiber,...) and OpenWrt.
+Connections must have a latency < 500ms for now.
 
 If MPTCP is not supported, OpenMPTCProuter can also use [Multi-link VPN (MLVPN)](https://github.com/markfoodyburton/MLVPN/commits/new-reorder) or [Glorytun UDP](https://github.com/angt/glorytun) with multipath support.
 

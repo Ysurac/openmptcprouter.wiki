@@ -1,10 +1,10 @@
 # Create a mirror
 
-Please use rsync://rsync.openmptcprouter.com/releases to obtain a copy of the release directory.
+Please use **rsync://rsync.openmptcprouter.com/releases** to obtain a copy of the release directory.
 
 _The current amount of data is nearing 1 TB as of May 2021. Each new release adds 5 GB._
 
-Use rsync://rsync.openmptcprouter.com/develop to obtain a copy of develop directory and rsync://rsync.openmptcprouter.com/packages for all compiled packages for each releases.
+Use **rsync://rsync.openmptcprouter.com/develop** to obtain a copy of develop directory and **rsync://rsync.openmptcprouter.com/packages** for all compiled packages for each releases.
 
 Due to current bandwidth constraints we kindly ask you to use something like rsync --bwlimit=8000 when initially pulling the data. Syncing the downloads share every 12 to 24 hours hours is ideal.
 

@@ -24,7 +24,7 @@ Configuration
 ***
 * [unsupported platform](Create-image-for-unsupported-platform)
 * [Snapshots](Snapshots)
-* [Create a mirror](Mirror)
+* [Create a mirror](Mirrors)
 ***
 [Technologies](Technologies)
 ***

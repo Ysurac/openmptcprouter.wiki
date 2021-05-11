@@ -1,3 +1,5 @@
+You can redirect ports < 65000 (port 65000 to 65535 are reserved for OpenMPTCProuter internal usage).
+
 You need to have a VPN set on OpenMPTCProuter (Glorytun TCP by default).
 
 # Redirect all ports from VPS to OpenMPTCProuter

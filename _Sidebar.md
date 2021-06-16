@@ -18,6 +18,7 @@ Configuration
 * [Block client Internet access](Block-client-Internet-access)
 * [Disable IPv6 on Freebox OS](Disable-IPv6-on-Freebox-OS)
 * [Optimization](Optimization)
+* [Test speed](Test-speed)
 * [OpenWrt Doc](https://openwrt.org/docs/start)
 ***
 * [FAQ](FAQ)

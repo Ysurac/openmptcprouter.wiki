@@ -18,11 +18,11 @@ _Ctrl+C to stop after at least 2 minutes to have real speed._
 
 # omr-iperf
 
-To test aggregated download speed from server:
+To test aggregated upload speed from server:
 
 ```omr-iperf```
 
-To test aggregated upload speed to server:
+To test aggregated download speed to server:
 
 ```omr-iperf vps -R```
 _(where vps is the name of the server)_

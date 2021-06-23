@@ -1,6 +1,6 @@
 # Create a mirror
 
-Please use **rsync://rsync.openmptcprouter.com/releases** to obtain a copy of the release directory.
+Please use **rsync://rsync.openmptcprouter.com/releases** to obtain a copy of the release directory (this clone https://download.openmptcprouter.com/refs/tags/).
 
 _The current amount of data is nearing 1 TB as of May 2021. Each new release adds 5 GB._
 

@@ -14,6 +14,7 @@ Tested and working on (in alphabetical order):
 * [Hetzner](https://www.hetzner.com/) Transfer limit to 20TB (DE, FI)
 * [Hosterlabs](https://hosterlabs.net/) No transfer limit, speed limited to 200Mb/s with 500Mb/s burst (CA)
 * [Hostworld](https://hostworld.uk/) no transfer limit (UK, US)
+* [Linode](https://www.linode.com/) transfer limit from 1TB to 20TB, speed from 1Gb/s to 12Gb/s (CA, DE, IN, UK, US, JP, SG, AU)
 * [Lunanode](https://www.lunanode.com) transfer limit from 1TB to 10TB, speed limited to 100Mb/s (CA, FR)
 * [Milkywan](https://milkywan.fr) IPv4 option is required (No traffic limit, port speed 10Gb/s) (FR)
 * [MVPS](https://www.mvps.net/) some SMTP limits (transfer limit from 3TB to 60TB, speed limited to 70Mb/s or 100Mb/s) (DE, FR, GR, NL, SE, UK)

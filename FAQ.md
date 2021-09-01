@@ -42,3 +42,7 @@ You can get them with the command: ```logread```
 * **Cisco ASA can block Multipath TCP**
 
 More info: [https://github.com/Ysurac/openmptcprouter/issues/851#issuecomment-592708069](https://github.com/Ysurac/openmptcprouter/issues/851#issuecomment-592708069)
+
+* **Google geolocalize me in a wrong country**
+
+You can set your country in https://www.google.com/preferences?hl=en&fg=1# and language in https://www.google.com/preferences?hl=en&fg=1#languages

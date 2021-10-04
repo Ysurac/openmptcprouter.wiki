@@ -42,7 +42,7 @@ If you want IPv6, configure it on the server before running the script.
 
 Connect with SSH on your server, using ssh command under Linux or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) under windows for example.
 
-You may need to update your serveur:
+You may need to update your server:
 ```sh
 apt-get update && apt-get upgrade
 ```

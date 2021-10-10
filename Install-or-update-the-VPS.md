@@ -14,6 +14,7 @@ Tested and working on (in alphabetical order):
 * [Hetzner](https://www.hetzner.com/) Transfer limit to 20TB (DE, FI)
 * [Hosterlabs](https://hosterlabs.net/) No transfer limit, speed limited to 200Mb/s with 500Mb/s burst (CA)
 * [Hostworld](https://hostworld.uk/) no transfer limit (UK, US)
+* [Kamatera](https://www.kamatera.com/) transfer limit from 1TB to 5TB (CA,DE,HK,IL,UK,US,NL)
 * [Linode](https://www.linode.com/) transfer limit from 1TB to 20TB, speed from 1Gb/s to 12Gb/s (CA, DE, IN, UK, US, JP, SG, AU)
 * [Lunanode](https://www.lunanode.com) transfer limit from 1TB to 10TB, speed limited to 100Mb/s (CA, FR)
 * [Milkywan](https://milkywan.fr) IPv4 option is required (No traffic limit, port speed 10Gb/s) (FR)

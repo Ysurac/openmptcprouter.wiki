@@ -12,7 +12,7 @@ Download the image, then copy it to a sdcard.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
-You can also use this commands under Linux:
+You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
@@ -44,7 +44,7 @@ Download the image, then copy it to a sdcard.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
-You can also use this commands under Linux:
+You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 
 ```sh
 gunzip openmptcprouter-*.img.gz
@@ -61,7 +61,7 @@ Download the image, then copy it to a sdcard.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
-You can also use this commands under Linux:
+You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
@@ -75,7 +75,7 @@ Download the image, then copy it to a sdcard.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
-You can also use this commands under Linux:
+You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
@@ -99,7 +99,7 @@ Image can also be copied to a HD or an USB key.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
 
-You can also use this commands under Linux:
+You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 ```sh
 gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync

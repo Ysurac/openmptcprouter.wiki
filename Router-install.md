@@ -53,7 +53,7 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 
 The Banana PI BPI-R2 is then available at ip 192.168.100.1
 
-### For NanoPI RS2
+### For NanoPI R2S/R4S
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to NanoPI WAN port.**
 

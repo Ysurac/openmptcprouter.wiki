@@ -3,7 +3,7 @@ You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-l
 
 MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
 
-Tested and working on (in alphabetical order):
+Tested and working on (in alphabetical order, this is **not** a recommendation list):
 * [Amazon AWS](https://aws.amazon.com) port range 0-65535 in UDP, TCP and ICMP must be opened (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
 * [Aruba Cloud](https://www.arubacloud.com/) (some transfer limits) (IT, CZ, FR, DE, UK, PL)
 * [BuyVM](https://buyvm.net/) no transfer limit, speed limited to 1000Mb/s (US, LU)

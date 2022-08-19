@@ -1,4 +1,8 @@
-**Any platform where images are not generated are unsupported platform. No support for any of them. This may or may not work**
+**Any platform where images are not generated are unsupported platform.**
+**No support for compilation. This may or may not work.**
+
+Compilation is done via Github Actions using this script: https://github.com/Ysurac/openmptcprouter-feeds/blob/develop/.github/workflows/main.yml
+
 
 You need to be under Linux with all tools needed to compile OpenWrt. This should be enough for Debian 10, as root:
 

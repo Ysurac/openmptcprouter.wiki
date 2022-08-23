@@ -36,7 +36,7 @@ Should work on most x86_64 KVM VPS (you need to be able to boot from local kerne
 
 Work with all dedicated server.
 
-## Install/Update on Debian 10 Buster x86_64
+## Install/Update on Debian 10 Buster/Debian 11 Bullseye x86_64
 **(recommended)**
 
 If you want IPv6, configure it on the server before running the script.
@@ -50,13 +50,19 @@ apt-get update && apt-get upgrade
 
 Then, as root:
 ```sh
-wget -O - https://www.openmptcprouter.com/server/debian10-x86_64.sh | sh
+wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | sh
 ```
 or
 ```sh
-wget https://www.openmptcprouter.com/server/debian10-x86_64.sh
-sh debian10-x86_64.sh
+wget https://www.openmptcprouter.com/server/debian-x86_64.sh
+sh debian-x86_64.sh
 ```
+
+If you want to use upstream MPTCP (kernel 5.15) _You need to also use router part with kernel 5.15_:
+```sh
+wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | UPSTREAM="yes" sh
+```
+
 **If you have a certificate error, try: ```apt-get install -y ca-certificates && sed -i '/^mozilla\/DST_Root_CA_X3/s/^/!/' /etc/ca-certificates.conf && update-ca-certificates -f```**
 
 This will install and configure mptcp kernel, shadowsocks, glorytun and shorewall (as firewall).

@@ -10,9 +10,6 @@ To test a eth1 download speed:
 
 ```omr-test-speed eth1```
 
-To test aggregated download speed from ovh proof server:
-
-```omr-test-speed ovh```
 
 _Ctrl+C to stop after at least 2 minutes to have real speed._
 

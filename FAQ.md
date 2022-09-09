@@ -47,6 +47,6 @@ More info: [https://github.com/Ysurac/openmptcprouter/issues/851#issuecomment-59
 
 You can set your country in https://www.google.com/preferences?hl=en&fg=1# and language in https://www.google.com/preferences?hl=en&fg=1#languages
 
-* I want to keep same interface name for my USB modems after reboot
+* **I want to keep same interface name for my USB modems after reboot**
 
 Check in System->OpenMPTCProuter, "Advanced settings" tab that "Disable interfaces auto rename" is unchecked.

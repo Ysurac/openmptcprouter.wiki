@@ -109,7 +109,7 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 Download a minimal install image: [http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar](http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar)
 ```
 # scp /path/to/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar ubnt@192.168.1.1:/tmp/
-# ssh ubnt@192.168.1.1 _(default pass: ubnt)_
+# ssh ubnt@192.168.1.1 (default pass: ubnt)
 ubnt@ubnt:/$ add system image /tmp/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar
 Checking upgrade image...Done
 Preparing to upgrade...Done

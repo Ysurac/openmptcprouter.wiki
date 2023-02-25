@@ -58,7 +58,7 @@ wget https://www.openmptcprouter.com/server/debian-x86_64.sh
 sh debian-x86_64.sh
 ```
 
-If you want to use upstream MPTCP (kernel 5.15) **You need to also use router part with kernel 5.15**:
+If you want to use upstream MPTCP (kernel 5.15) **You need to also use router part with kernel 5.15, it's not the default image**:
 ```sh
 wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | UPSTREAM="yes" sh
 ```

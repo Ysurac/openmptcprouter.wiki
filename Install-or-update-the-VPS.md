@@ -66,7 +66,7 @@ wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | UPSTREAM="yes
 ```
 For kernel 6.1 **You need to also use router part with kernel 6.1, it's not the default image**:
 ```sh
-wget -O - http://www.openmptcprouter.com/server/debian-x86_64.sh | UPSTREAM6="yes" sh
+wget -O - http://www.openmptcprouter.com/server-test/debian-x86_64.sh | UPSTREAM6="yes" sh
 ```
 
 **If you have a certificate error, try: ```apt-get install -y ca-certificates && sed -i '/^mozilla\/DST_Root_CA_X3/s/^/!/' /etc/ca-certificates.conf && update-ca-certificates -f```**

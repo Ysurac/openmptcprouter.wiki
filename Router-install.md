@@ -10,7 +10,7 @@ _sysupgrade_ images are for upgrade, for a first installation use _factory_ imag
 
 Download the image, then copy it to a sdcard.
 
-You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS.
+You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS or [Rufus](https://rufus.ie/) available for Windows as sometimes etcher seems to fail...
 
 You can also use this commands under Linux (replace openmptcprouter-*.img.gz with the full filename of the image you want):
 ```sh

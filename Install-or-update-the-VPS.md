@@ -10,7 +10,7 @@ Tested and working on (in alphabetical order, this is **not** a recommendation l
 * [BuyVM](https://buyvm.net/) no transfer limit, speed limited to 1000Mb/s (US, LU)  _(there is some issue with the script on this provider)_
 * [Digital Ocean](https://m.do.co/c/459e3382ecf8) (some transfer limits) (US, NL, SG, UK, DE, CA, IN)
 * ~~[fastpipe.io](https://www.fastpipe.io) (GERMANY)~~ _(there is some issue with the script on this provider)_
-* [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (no transfer limit, speed limited to 200Mb/s) (FR)
+* [Firstheberg](https://www.firstheberg.com/fr/vps-kvm-ssd-windows-linux) VPS (no transfer limit, speed limited to 200Mb/s) (FR) _(Partition / go Read Only sometimes, a reboot fix the issue)_
 * [Google Cloud Platform](https://cloud.google.com/) port range 0-65535 in UDP, TCP and ICMP must be opened (US, CA, BR, FI, BE, UK, NL, DE, SW, TW, HK, JP, SG, AU,...)
 * [Hetzner](https://www.hetzner.com/) Transfer limit to 20TB (DE, FI)
 * [Hosterlabs](https://hosterlabs.net/) No transfer limit, speed limited to 200Mb/s with 500Mb/s burst (CA)

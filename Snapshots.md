@@ -15,6 +15,6 @@ For kernel 6.1 You need to also use router part with kernel 6.1:
 wget -O - http://www.openmptcprouter.com/server-test/debian-x86_64.sh | UPSTREAM6="yes" sh
 ```
 For the develop router snapshot generated images: 
-[https://download.openmptcprouter.com/develop/](https://snapshot.openmptcprouter.com/)
+[https://snapshots.openmptcprouter.com/](https://snapshots.openmptcprouter.com/)
 
 Both need to be used: the snapshot router image may need the latest server develop script.

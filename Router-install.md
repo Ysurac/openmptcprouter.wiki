@@ -138,6 +138,46 @@ root@OpenWrt:/$ sysupgrade -F -n /tmp/openmptcprouter-v0.58.4-ramips-mt7621-ubnt
 ```
 Boot is quite long, and OpenMPTCProuter interface will be available on eth0.
 
+### Fort RUTX 12/50 kernel 6.1
+
+
+1. Enable SSH in the Teltonika UI
+   (System --> Administration --> Access Control)
+
+2. Check from which partition set the device is currently running from.
+``` 
+  $ cat /proc/boot_info/rootfs/primaryboot
+```
+   In case this output reads 0, install a Software update from Teltonika
+   first. After upgrade completion, check this file now reads 1 before
+   continuing.
+
+2. Transfer the OpenWrt factory image to the device using scp. Use the
+   same password (user root!) as used for the Web-UI.
+
+```
+   $ scp -O openmptcprouter-*-factory.ubiroot@192.168.1.1:/tmp
+````
+
+3. Connect to the device using ssh as the root user.
+
+4. Install OpenWrt by writing the factory image to flash.
+```
+   $ ubiformat /dev/mtd16 -y -f /tmp/openwrt-factory.bin
+```
+5. Instruct the bootloaer to boot from the first partition set.
+```
+   $ echo 0 > /proc/boot_info/rootfs/primaryboot
+   $ cat /proc/boot_info/getbinary_bootconfig > /tmp/bootconfig.bin
+   $ cat /proc/boot_info/getbinary_bootconfig1 > /tmp/bootconfig1.bin
+   $ mtd write /tmp/bootconfig.bin /dev/mtd2
+   $ mtd write /tmp/bootconfig1.bin /dev/mtd3
+```
+6. Reboot the device.
+```
+   $ reboot
+```
+
 # Update
 
 Save the configuration **System->Backup/Flash Firmware->Backup->Generate archive**.

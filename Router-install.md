@@ -177,6 +177,8 @@ Boot is quite long, and OpenMPTCProuter interface will be available on eth0.
 ```
    $ reboot
 ```
+7. Wait for some long minutes
+8. Connect to 192.168.100.1 using WAN port
 
 # Update
 

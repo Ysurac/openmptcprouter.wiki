@@ -156,7 +156,7 @@ Boot is quite long, and OpenMPTCProuter interface will be available on eth0.
    same password (user root!) as used for the Web-UI.
 
 ```
-   $ scp -O openmptcprouter-*-factory.ubiroot@192.168.1.1:/tmp
+   $ scp -O openmptcprouter-*-factory.ubi root@192.168.1.1:/tmp
 ````
 
 3. Connect to the device using ssh as the root user.

@@ -23,7 +23,7 @@ _If the platform already exist, replace myplatform by the platform name like x86
 
 _OMR_FEED_SRC="master" use master branch of OpenMPTCProuter_
 
-**You can replace "master" in both checkout en OMR_FEED_SRC to a tagged branch like "v0.58.5".**
+**You can replace "master" in both checkout en OMR_FEED_SRC to a tagged branch like "v0.58.5" or you can use "develop" branch.**
 
 The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 

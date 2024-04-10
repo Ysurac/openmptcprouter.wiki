@@ -1,7 +1,7 @@
 From OpenMPTCProuter 0.60 you can ByPass via a VPN configured on the server side in Services->OMR-ByPass.
 You need to have a VPN configured on "vpn1" interface on the server.
 
-For NordVPN, you can download UDP OpenVPN conf file from https://nordvpn.com/ovpn/ put it in ```/etc/openvpn/vpn1.conf``` and modify it like this:
+For NordVPN, you can download UDP OpenVPN conf file from https://nordvpn.com/ovpn/ or https://nordvpn.com/servers/tools/ put it in ```/etc/openvpn/vpn1.conf``` and modify it like this:
 ```
 client
 dev-type tun

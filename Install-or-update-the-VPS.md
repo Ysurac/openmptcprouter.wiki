@@ -1,7 +1,5 @@
 
-You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev), Glorytun, and a few services installed on the VPS. The VPS script will install and configure them  for you.
-
-MPTCP will not work on OpenVZ but you can use Glorytun UDP if TUN module is available.
+You need to have a [MPTCP](https://www.multipath-tcp.org/) kernel,[shadowsocks-libev](https://github.com/shadowsocks/shadowsocks-libev), [shadowsocks-go](https://github.com/database64128/shadowsocks-go), V2Ray, XRay, Glorytun, and a few services installed on the VPS. The VPS script will install and configure them  for you.
 
 Tested and working on (in alphabetical order, this is **not** a recommendation list):
 * [Amazon AWS](https://aws.amazon.com) port range 0-65535 in UDP, TCP and ICMP must be opened (US, ZA, HK, CA, UK, BR, BH, IT, IE, DE, JP,...)
@@ -34,7 +32,7 @@ The VPS/server need to have the lowest latency as possible with your connections
 
 Should work on most x86_64 KVM VPS (you need to be able to boot from local kernel) with at least 1024Mo RAM.
 
-**Can't work with LXC VPS or in Docker** (or host need to have the MPTCP patched kernel).
+**Can't work with OpenVZ, LXC VPS or in Docker** (or host need to have the MPTCP patched kernel).
 
 Work with all dedicated server.
 

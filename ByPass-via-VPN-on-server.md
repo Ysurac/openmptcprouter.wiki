@@ -26,7 +26,7 @@ verify-x509-name CN=fr865.nordvpn.com
 
 remote-cert-tls server
 
-# Change this line to have autoconfiguration:
+# Change this line to user auth/pass automatically:
 auth-user-pass /etc/openvpn/nordvpn.txt
 verb 3
 pull

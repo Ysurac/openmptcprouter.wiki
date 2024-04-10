@@ -4,7 +4,7 @@ You can download precompiled images from [https://www.openmptcprouter.com/](http
 
 _sysupgrade_ images are for upgrade, for a first installation use _factory_ image.
 
-### For Raspberry PI 2/3/4
+### For Raspberry PI 2/3/4/5
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to RPI ethernet port.**
 
@@ -53,7 +53,7 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 
 The Banana PI BPI-R2 is then available at ip 192.168.100.1
 
-### For NanoPI R2S/R4S
+### For NanoPI R2S/R4S/R5S
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to NanoPI WAN port.**
 

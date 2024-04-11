@@ -64,7 +64,7 @@ If you want to use legacy MPTCP:
 
 For kernel 5.4 **You need to also use router part with kernel 5.4, it's not the default image**:
 ```sh
-wget -O - https://www.openmptcprouter.com/server-test/debian-x86_64.sh | KERNEL="5.4" sh
+wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | KERNEL="5.4" sh
 ```
 
 **If you have a certificate error, try: ```apt-get install -y ca-certificates && sed -i '/^mozilla\/DST_Root_CA_X3/s/^/!/' /etc/ca-certificates.conf && update-ca-certificates -f```**

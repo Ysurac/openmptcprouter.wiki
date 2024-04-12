@@ -1,3 +1,5 @@
+**Config not complete, missing remove of default route**
+
 From OpenMPTCProuter 0.60 you can ByPass via a VPN configured on the server side in Services->OMR-ByPass.
 You need to have a VPN configured on "vpn1" interface on the server.
 

@@ -105,6 +105,12 @@ gunzip openmptcprouter-*.img.gz
 dd bs=4M if=openmptcprouter-*.img of=/dev/sdX conv=fsync
 ```
 
+or if you have one NVMe disk:
+```sh
+gunzip openmptcprouter-*.img.gz
+dd bs=4M if=openmptcprouter-*.img of=/dev/nvme0n1 conv=fsync
+```
+
 ### For EdgeRouter X
 Download a minimal install image: [http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar](http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar)
 ```

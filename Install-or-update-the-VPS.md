@@ -14,6 +14,7 @@ Tested and working on (in alphabetical order, this is **not** a recommendation l
 * [Hosterlabs](https://hosterlabs.net/) No transfer limit, speed limited to 200Mb/s with 500Mb/s burst (CA)
 * [Hostworld](https://hostworld.uk/) no transfer limit (UK, US)
 * [HT-Hosting](https://ht-hosting.de) transfer limit from 3TB to unlimited, port speed 10Gb/s with 1Gb/s guaranteed (DE)
+* [Infomaniak](https://www.infomaniak.com) no transfer limit, speed limit from 500Mb/s to 25Gb/s (CH)
 * [Ionos](https://www.ionos.fr) No transfer limit, speed limited to 1Gb/s (FR,DE,ES,UK,US)
 * [Kamatera](https://www.kamatera.com/) transfer limit from 1TB to 5TB (CA,DE,HK,IL,UK,US,NL)
 * [Linode](https://www.linode.com/) transfer limit from 1TB to 20TB, speed from 1Gb/s to 12Gb/s (CA, DE, IN, UK, US, JP, SG, AU)

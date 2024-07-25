@@ -11,7 +11,7 @@ Set encryption key:
 ![](http://www.openmptcprouter.com/img/wifi/Screenshot_20200507_225132.png)
 
 
-In Network->Interfaces menu, configure wifi interface:
+In Network->Interfaces menu, configure wifi interface, select protocol "Static" then:
 ![](http://www.openmptcprouter.com/img/wifi/Screenshot_20200507_225157.png)
 
 Add the interface to firewall lan section:

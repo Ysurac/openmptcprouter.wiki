@@ -144,6 +144,8 @@ root@OpenWrt:/$ sysupgrade -F -n /tmp/openmptcprouter-v0.58.4-ramips-mt7621-ubnt
 ```
 Boot is quite long, and OpenMPTCProuter interface will be available on eth0.
 
+Since kernel 6.6, you need to follow this guide for upgrade: https://github.com/darkxst/erx-migration
+
 ### For RUTX 12/50 kernel 6.1 snapshot
 
 

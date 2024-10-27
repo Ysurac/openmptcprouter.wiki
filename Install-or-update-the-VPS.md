@@ -53,12 +53,12 @@ apt-get update && apt-get upgrade
 
 Then, as root:
 ```sh
-wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | KERNEL="6.1" sh
+wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | KERNEL="6.6" sh
 ```
 or
 ```sh
 wget https://www.openmptcprouter.com/server/debian-x86_64.sh
-KERNEL="6.1" sh debian-x86_64.sh
+KERNEL="6.6" sh debian-x86_64.sh
 ```
 
 If you want to use legacy MPTCP:

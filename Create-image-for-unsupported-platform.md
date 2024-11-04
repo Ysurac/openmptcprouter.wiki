@@ -36,4 +36,4 @@ If it's a not yet supported platform, select your arch in the menu and build it 
 # make -j6
 ```
 
-When finished, files are located in the directory ```source/bin```.
+When finished, files are located in the directory ```myplatform/source/bin```.

@@ -85,7 +85,7 @@ The Espressobin is then available at ip 192.168.100.1
 
 
 ### For Virtualbox
-Set one interface as **Server Intel PRO/1000 MT (82545EM)** set to bridge with promiscous mode enabled. Or better, add multiples network interfaces.
+Set one interface as **Server Intel PRO/1000 MT (82545EM)** or **virtio-net** set to bridge with promiscous mode enabled. Or better, add multiples network interfaces in the bridge.
 
 
 ### For ESXI

@@ -31,9 +31,9 @@ The script ```build.sh``` accepts all ```make``` arguments (like ```-j```).
 
 If it's a not yet supported platform, select your arch in the menu and build it like this, as user:
 ```
-# cd myplatform/source
+# cd myplatform/<OMR_KERNEL>/source
 # make menuconfig 
 # make -j6
 ```
 
-When finished, files are located in the directory ```myplatform/source/bin```.
+When finished, files are located in the directory ```myplatform/<OMR_KERNEL>/source/bin```.

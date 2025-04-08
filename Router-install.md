@@ -8,7 +8,7 @@ _sysupgrade_ images are for upgrade, for a first installation use _factory_ imag
 
 **You don't need ethernet adapters, only a switch is enough. Modems doesn't need to be directly connected to RPI ethernet port.**
 
-Download the image, then copy it to a sdcard.
+Download the SquashFS image, then copy it to a sdcard.
 
 You can use [etcher](https://etcher.io/) graphical interface available for Windows, Linux and MacOS, [Rufus](https://rufus.ie/) or [Win32 Disk Imager](https://win32diskimager.org/) available for Windows as sometimes etcher seems to fail...
 

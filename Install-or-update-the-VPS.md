@@ -61,6 +61,8 @@ wget https://www.openmptcprouter.com/server/debian-x86_64.sh
 KERNEL="6.12" sh debian-x86_64.sh
 ```
 
+In case it's not working, you can try snapshot script: [[Snapshots]]
+
 If you want to use legacy MPTCP:
 
 For kernel 5.4 **You need to also use router part with kernel 5.4, it's not the default image**:

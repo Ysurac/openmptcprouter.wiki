@@ -117,6 +117,7 @@ You can follow this guide: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka
 
 ### For RUTX 12/50 kernel 6.1 snapshot
 
+(current  release is not working on RUTX12)
 
 1. Enable SSH in the Teltonika UI
    (System --> Administration --> Access Control)

@@ -112,39 +112,8 @@ dd bs=4M if=openmptcprouter-*.img of=/dev/nvme0n1 conv=fsync
 ```
 
 ### For EdgeRouter X
-Download a minimal install image: [http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar](http://openwrt.jaru.eu.org/openwrt-18.06/targets/ramips/mt7621/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar)
-```
-# scp /path/to/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar ubnt@192.168.1.1:/tmp/
-# ssh ubnt@192.168.1.1 (default pass: ubnt)
-ubnt@ubnt:/$ add system image /tmp/openwrt-18.06-snapshot-r7911-f65330d27d-ramips-mt7621-ubnt-erx-initramfs-factory.tar
-Checking upgrade image...Done
-Preparing to upgrade...Done
-Copying upgrade image.../usr/bin/ubnt-upgrade: line 509: [: too many arguments
-Done
-Removing old image...Done
-Checking upgrade image...Done
-Copying config data...Done
-Finishing upgrade...Done
-Upgrade completed
 
-ubnt@ubnt:/$ show system image
-The system currently has the following image(s) installed:
-ramips Bleeding Edge r7911 (default boot) 
-v1.7.1.4821926.151103.1114 (running image) 
-A reboot is needed to boot default image
-
-ubnt@ubnt:/$ reboot
-```
-SSH is available on eth2 after reboot (or eth0?).
-Then download OpenMPTCProuter sysupgrade image and update the router:
-```
-# scp /path/to/openmptcprouter-v0.58.4-ramips-mt7621-ubnt_edgerouter-x-squashfs-sysupgrade.bin root@192.168.1.1:/tmp/
-# ssh root@192.168.1.1
-root@OpenWrt:/$ sysupgrade -F -n /tmp/openmptcprouter-v0.58.4-ramips-mt7621-ubnt_edgerouter-x-squashfs-sysupgrade.bin
-```
-Boot is quite long, and OpenMPTCProuter interface will be available on eth0.
-
-Since kernel 6.6, you need to follow this guide for upgrade: https://github.com/darkxst/erx-migration
+You can follow this guide: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka
 
 ### For RUTX 12/50 kernel 6.1 snapshot
 

@@ -1,9 +1,9 @@
 
 You can test future releases but this can be really unstable. No support on them.
 
-For the develop server script (same script for Debian 9/10/11/12 and Ubuntu), for kernel <=6.12:
+For the develop server script (same script for Debian 9/10/11/12 and Ubuntu):
 ```
-wget -O - https://www.openmptcprouter.com/server-test/debian-x86_64.sh | KERNEL="6.12" sh
+wget -O - https://www.openmptcprouter.com/server-test/debian-x86_64.sh | KERNEL="6.18" sh
 ```
 
 Fail2ban is now installed by default, you can disable it by adding FAIL2BAN="no" before the ```sh``` on command line.

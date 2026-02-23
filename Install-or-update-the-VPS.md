@@ -38,9 +38,9 @@ Should work on most x86_64 KVM VPS (you need to be able to boot from local kerne
 Work with all dedicated server.
 
 ## Install/Update
-Use Debian 10 Buster, Debian 11 Bullseye or Debian 12 Bookworm x86_64 **(recommended)**
+Use Debian 10 Buster, Debian 11 Bullseye, Debian 12 Bookworm or Debian 13 x86_64 or ARM **(recommended)**
 
-_This will update Debian to Debian 12 on installation._
+_This will update Debian to Debian 13 on installation._
 
 If you want IPv6, configure it on the server before running the script.
 

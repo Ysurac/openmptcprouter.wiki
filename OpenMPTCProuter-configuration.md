@@ -21,23 +21,6 @@ As wan1 gateway set `192.168.10.1` and IP `192.168.10.2` (IPv4 netmask `255.255.
 
 As wan2 gateway set `192.168.11.1` and IP `192.168.11.2` (IPv4 netmask `255.255.255.0`)
 
-## Manual configuration
-
-**You should really use the wizard if you don't know what you are doing**
-
-Set wan1 to fixed IP `192.168.10.2`:
-![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_155958.png)
-
-Set wan2 to fixed IP `192.168.11.2`:
-![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_155656.png)
-
-Configure shadowsocks:
-![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180217_160220.png)
-Edit local instance and enable it, then enable shadowsocks Redir Rules:
-![](http://www.openmptcprouter.com/img/tutorial/Screenshot_20180220_140152.png)
-
-You can now set IP 192.168.100.1 as gateway of your clients or enable DHCP server on lan interface.
-
 ## Set OpenMPTCProuter IP via SSH/Console
 ``
 uci set network.lan.ipaddr='your-static-ip-address' && uci commit && reboot

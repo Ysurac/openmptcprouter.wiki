@@ -9,6 +9,7 @@
 Configuration
 * [Minimum configuration](OpenMPTCProuter-configuration)
 * [Full router user manual](https://github.com/Ysurac/openmptcprouter-feeds/blob/develop/doc/USER-MANUAL.md)
+* [AI](AI)
 * [Port forwarding](Port-forwarding)
 * [VPN over OMR](VPN-over-OpenMPTCProuter)
 * [Pi-hole on OMR VPS](Pi-hole)

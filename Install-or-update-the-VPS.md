@@ -53,12 +53,12 @@ apt-get update && apt-get upgrade
 
 Then, as root:
 ```sh
-wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | KERNEL="6.12" sh
+wget -O - https://www.openmptcprouter.com/server/debian-x86_64.sh | sh
 ```
 or (in case of failure)
 ```sh
 wget https://www.openmptcprouter.com/server/debian-x86_64.sh
-KERNEL="6.12" sh debian-x86_64.sh
+sh debian-x86_64.sh
 ```
 
 In case it's not working, you can try snapshot script: [[Snapshots]]

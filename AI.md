@@ -6,6 +6,8 @@ AI work when you use weight-* or DSCP-* MPTCP scheduler.
 
 **On the VPS:**
 
+_**It's still experimental**_
+
 To install it: ```wget https://github.com/Ysurac/openmptcprouter-vps-admin/raw/refs/heads/develop/install_omr-ai.sh | sh```
 
 

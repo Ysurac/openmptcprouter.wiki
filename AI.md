@@ -8,7 +8,7 @@ AI work when you use weight-* or DSCP-* MPTCP scheduler.
 
 _**It's still experimental**_
 
-To install it: ```wget https://github.com/Ysurac/openmptcprouter-vps-admin/raw/refs/heads/develop/install_omr-ai.sh | sh```
+To install it: ```wget -O - https://github.com/Ysurac/openmptcprouter-vps-admin/raw/refs/heads/develop/install_omr-ai.sh | sh```
 
 
 There is also an experimental docker-compose.yml to install it directly on the x86_64 router: https://github.com/Ysurac/openmptcprouter-vps-admin/raw/refs/heads/develop/docker-compose.yml
